@@ -1,192 +1,192 @@
 {
  "_doc": "分層幣池(單一真相)。main=可實盤(D 端交易掃描吃這層); observe=只蒐資料不交易(D 端 kline_archive/orderbook 吃 main+observe); promote_candidates=流動性與歷史合格但缺一年驗證, 跑驗證後才可升 main。main 永不自動長大 -- 這是 XMR 事故(實彈在跑而回測沒看過)的程式化防線。",
  "version": 1,
- "reviewed_at": "2026-11-27T09:20",
+ "reviewed_at": "2026-11-30T09:20",
  "review_days": 3,
- "next_review": "2026-11-30T09:20",
+ "next_review": "2026-12-03T09:20",
  "validated_source": "ad_consistency frozen set",
  "main": [
   {
    "symbol": "BTC-USDT",
-   "vol24h_m": 749.3,
+   "vol24h_m": 1050.8,
    "spread_bps": 0.0,
-   "age_days": 2424.4,
+   "age_days": 2427.4,
    "thin_volume": false,
    "thin_spread": false
   },
   {
    "symbol": "ETH-USDT",
-   "vol24h_m": 326.6,
+   "vol24h_m": 336.7,
    "spread_bps": 0.1,
-   "age_days": 2424.4,
+   "age_days": 2427.4,
    "thin_volume": false,
    "thin_spread": false
   },
   {
    "symbol": "SOL-USDT",
-   "vol24h_m": 178.8,
-   "spread_bps": 1.1,
-   "age_days": 1849.4,
-   "thin_volume": false,
-   "thin_spread": false
-  },
-  {
-   "symbol": "NEAR-USDT",
-   "vol24h_m": 36.2,
-   "spread_bps": 3.2,
-   "age_days": 1848.4,
-   "thin_volume": false,
-   "thin_spread": false
-  },
-  {
-   "symbol": "XRP-USDT",
-   "vol24h_m": 26.7,
-   "spread_bps": 1.1,
-   "age_days": 2005.4,
-   "thin_volume": false,
-   "thin_spread": false
-  },
-  {
-   "symbol": "ARB-USDT",
-   "vol24h_m": 24.6,
-   "spread_bps": 0.9,
-   "age_days": 1345.4,
-   "thin_volume": false,
-   "thin_spread": false
-  },
-  {
-   "symbol": "AAVE-USDT",
-   "vol24h_m": 23.3,
-   "spread_bps": 1.1,
-   "age_days": 1844.4,
-   "thin_volume": false,
-   "thin_spread": false
-  },
-  {
-   "symbol": "UNI-USDT",
-   "vol24h_m": 21.4,
-   "spread_bps": 2.1,
-   "age_days": 1844.4,
+   "vol24h_m": 173.1,
+   "spread_bps": 1.2,
+   "age_days": 1852.4,
    "thin_volume": false,
    "thin_spread": false
   },
   {
    "symbol": "ADA-USDT",
-   "vol24h_m": 19.0,
-   "spread_bps": 6.7,
-   "age_days": 2005.4,
-   "thin_volume": false,
-   "thin_spread": false
-  },
-  {
-   "symbol": "LINK-USDT",
-   "vol24h_m": 17.9,
-   "spread_bps": 1.1,
-   "age_days": 2209.4,
-   "thin_volume": false,
-   "thin_spread": false
-  },
-  {
-   "symbol": "OP-USDT",
-   "vol24h_m": 17.1,
-   "spread_bps": 1.4,
-   "age_days": 1640.4,
-   "thin_volume": false,
-   "thin_spread": false
-  },
-  {
-   "symbol": "INJ-USDT",
-   "vol24h_m": 16.7,
-   "spread_bps": 1.6,
-   "age_days": 1522.4,
+   "vol24h_m": 64.3,
+   "spread_bps": 6.9,
+   "age_days": 2008.4,
    "thin_volume": false,
    "thin_spread": false
   },
   {
    "symbol": "AVAX-USDT",
-   "vol24h_m": 16.2,
-   "spread_bps": 1.5,
-   "age_days": 1890.4,
+   "vol24h_m": 63.3,
+   "spread_bps": 1.6,
+   "age_days": 1893.4,
    "thin_volume": false,
    "thin_spread": false
   },
   {
-   "symbol": "BNB-USDT",
-   "vol24h_m": 15.5,
-   "spread_bps": 0.2,
-   "age_days": 1721.4,
+   "symbol": "XRP-USDT",
+   "vol24h_m": 62.1,
+   "spread_bps": 1.1,
+   "age_days": 2008.4,
    "thin_volume": false,
    "thin_spread": false
   },
   {
-   "symbol": "BCH-USDT",
-   "vol24h_m": 14.9,
+   "symbol": "OP-USDT",
+   "vol24h_m": 45.9,
    "spread_bps": 1.4,
-   "age_days": 2389.4,
+   "age_days": 1643.4,
    "thin_volume": false,
    "thin_spread": false
   },
   {
-   "symbol": "DOGE-USDT",
-   "vol24h_m": 12.3,
-   "spread_bps": 1.8,
-   "age_days": 1844.4,
-   "thin_volume": false,
-   "thin_spread": false
-  },
-  {
-   "symbol": "LTC-USDT",
-   "vol24h_m": 12.1,
-   "spread_bps": 2.3,
-   "age_days": 2005.4,
-   "thin_volume": false,
-   "thin_spread": false
-  },
-  {
-   "symbol": "FIL-USDT",
-   "vol24h_m": 12.0,
-   "spread_bps": 1.8,
-   "age_days": 1844.4,
+   "symbol": "NEAR-USDT",
+   "vol24h_m": 43.9,
+   "spread_bps": 3.3,
+   "age_days": 1851.4,
    "thin_volume": false,
    "thin_spread": false
   },
   {
    "symbol": "APT-USDT",
-   "vol24h_m": 10.8,
+   "vol24h_m": 36.3,
    "spread_bps": 2.6,
-   "age_days": 1500.4,
+   "age_days": 1503.4,
+   "thin_volume": false,
+   "thin_spread": false
+  },
+  {
+   "symbol": "BNB-USDT",
+   "vol24h_m": 35.3,
+   "spread_bps": 0.2,
+   "age_days": 1724.4,
+   "thin_volume": false,
+   "thin_spread": false
+  },
+  {
+   "symbol": "DOGE-USDT",
+   "vol24h_m": 34.6,
+   "spread_bps": 1.7,
+   "age_days": 1847.4,
+   "thin_volume": false,
+   "thin_spread": false
+  },
+  {
+   "symbol": "LINK-USDT",
+   "vol24h_m": 31.7,
+   "spread_bps": 1.1,
+   "age_days": 2212.4,
+   "thin_volume": false,
+   "thin_spread": false
+  },
+  {
+   "symbol": "LTC-USDT",
+   "vol24h_m": 29.4,
+   "spread_bps": 2.3,
+   "age_days": 2008.4,
+   "thin_volume": false,
+   "thin_spread": false
+  },
+  {
+   "symbol": "AAVE-USDT",
+   "vol24h_m": 29.3,
+   "spread_bps": 1.1,
+   "age_days": 1847.4,
+   "thin_volume": false,
+   "thin_spread": false
+  },
+  {
+   "symbol": "UNI-USDT",
+   "vol24h_m": 29.1,
+   "spread_bps": 2.1,
+   "age_days": 1847.4,
+   "thin_volume": false,
+   "thin_spread": false
+  },
+  {
+   "symbol": "ATOM-USDT",
+   "vol24h_m": 25.9,
+   "spread_bps": 8.5,
+   "age_days": 1851.4,
+   "thin_volume": false,
+   "thin_spread": false
+  },
+  {
+   "symbol": "INJ-USDT",
+   "vol24h_m": 23.5,
+   "spread_bps": 1.6,
+   "age_days": 1525.4,
+   "thin_volume": false,
+   "thin_spread": false
+  },
+  {
+   "symbol": "ARB-USDT",
+   "vol24h_m": 23.2,
+   "spread_bps": 0.9,
+   "age_days": 1348.4,
+   "thin_volume": false,
+   "thin_spread": false
+  },
+  {
+   "symbol": "FIL-USDT",
+   "vol24h_m": 18.9,
+   "spread_bps": 1.9,
+   "age_days": 1847.4,
+   "thin_volume": false,
+   "thin_spread": false
+  },
+  {
+   "symbol": "ETC-USDT",
+   "vol24h_m": 17.2,
+   "spread_bps": 1.7,
+   "age_days": 1692.4,
+   "thin_volume": false,
+   "thin_spread": false
+  },
+  {
+   "symbol": "BCH-USDT",
+   "vol24h_m": 15.0,
+   "spread_bps": 0.5,
+   "age_days": 2392.4,
    "thin_volume": false,
    "thin_spread": false
   },
   {
    "symbol": "TRX-USDT",
-   "vol24h_m": 9.2,
+   "vol24h_m": 10.8,
    "spread_bps": 0.3,
-   "age_days": 1837.4,
-   "thin_volume": true,
+   "age_days": 1840.4,
+   "thin_volume": false,
    "thin_spread": false
   },
   {
    "symbol": "DOT-USDT",
-   "vol24h_m": 8.8,
-   "spread_bps": 1.5,
-   "age_days": 1891.4,
-   "thin_volume": true,
-   "thin_spread": false
-  },
-  {
-   "symbol": "ETC-USDT",
-   "vol24h_m": 7.8,
-   "spread_bps": 1.7,
-   "age_days": 1689.4,
-   "thin_volume": true,
-   "thin_spread": false
-  },
-  {
-   "symbol": "ATOM-USDT",
-   "vol24h_m": 6.1,
-   "spread_bps": 8.2,
-   "age_days": 1848.4,
+   "vol24h_m": 8.6,
+   "spread_bps": 1.6,
+   "age_days": 1894.4,
    "thin_volume": true,
    "thin_spread": false
   }
@@ -195,469 +195,434 @@
  "promote_candidates": [
   {
    "symbol": "ZEC-USDT",
-   "vol24h_m": 146.7,
+   "vol24h_m": 130.7,
    "spread_bps": 0.1,
-   "age_days": 412.6,
-   "reason": "已過一年驗證且流動性足, 只是還沒加進 D 池(可低成本升)"
-  },
-  {
-   "symbol": "NCSKNVDA2USD-USDT",
-   "vol24h_m": 44.7,
-   "spread_bps": 0.7,
-   "age_days": 378.7,
-   "reason": "量能與歷史都達理想值, 缺一年驗證"
-  },
-  {
-   "symbol": "1000PEPE-USDT",
-   "vol24h_m": 42.3,
-   "spread_bps": 0.3,
-   "age_days": 1193.4,
-   "reason": "量能與歷史都達理想值, 缺一年驗證"
-  },
-  {
-   "symbol": "SUI-USDT",
-   "vol24h_m": 26.7,
-   "spread_bps": 1.5,
-   "age_days": 1304.4,
-   "reason": "量能與歷史都達理想值, 缺一年驗證"
-  },
-  {
-   "symbol": "CRV-USDT",
-   "vol24h_m": 25.4,
-   "spread_bps": 5.7,
-   "age_days": 1746.4,
-   "reason": "量能與歷史都達理想值, 缺一年驗證"
-  },
-  {
-   "symbol": "ENS-USDT",
-   "vol24h_m": 24.9,
-   "spread_bps": 2.8,
-   "age_days": 1738.4,
-   "reason": "量能與歷史都達理想值, 缺一年驗證"
-  },
-  {
-   "symbol": "CFX-USDT",
-   "vol24h_m": 23.8,
-   "spread_bps": 8.6,
-   "age_days": 1387.4,
-   "reason": "量能與歷史都達理想值, 缺一年驗證"
-  },
-  {
-   "symbol": "HYPE-USDT",
-   "vol24h_m": 22.6,
-   "spread_bps": 0.2,
-   "age_days": 707.6,
-   "reason": "量能與歷史都達理想值, 缺一年驗證"
-  },
-  {
-   "symbol": "GALA-USDT",
-   "vol24h_m": 22.1,
-   "spread_bps": 7.4,
-   "age_days": 1717.4,
-   "reason": "量能與歷史都達理想值, 缺一年驗證"
-  },
-  {
-   "symbol": "ONDO-USDT",
-   "vol24h_m": 19.3,
-   "spread_bps": 3.5,
-   "age_days": 1041.5,
+   "age_days": 415.6,
    "reason": "已過一年驗證且流動性足, 只是還沒加進 D 池(可低成本升)"
   },
   {
    "symbol": "EVAA-USDT",
-   "vol24h_m": 17.4,
-   "spread_bps": 2.4,
-   "age_days": 419.6,
+   "vol24h_m": 121.9,
+   "spread_bps": 4.6,
+   "age_days": 422.6,
    "reason": "量能與歷史都達理想值, 缺一年驗證"
   },
   {
-   "symbol": "NOT-USDT",
-   "vol24h_m": 17.1,
-   "spread_bps": 13.6,
-   "age_days": 923.6,
-   "reason": "量能與歷史都達理想值, 缺一年驗證"
-  },
-  {
-   "symbol": "LDO-USDT",
-   "vol24h_m": 16.8,
-   "spread_bps": 4.2,
-   "age_days": 1586.4,
-   "reason": "量能與歷史都達理想值, 缺一年驗證"
-  },
-  {
-   "symbol": "BLUR-USDT",
-   "vol24h_m": 16.5,
-   "spread_bps": 1.0,
-   "age_days": 1381.4,
-   "reason": "量能與歷史都達理想值, 缺一年驗證"
-  },
-  {
-   "symbol": "COMP-USDT",
-   "vol24h_m": 15.5,
-   "spread_bps": 16.6,
-   "age_days": 1745.4,
-   "reason": "量能與歷史都達理想值, 缺一年驗證"
-  },
-  {
-   "symbol": "ICP-USDT",
-   "vol24h_m": 14.8,
-   "spread_bps": 4.9,
-   "age_days": 1856.4,
-   "reason": "量能與歷史都達理想值, 缺一年驗證"
-  },
-  {
-   "symbol": "ORDI-USDT",
-   "vol24h_m": 14.4,
-   "spread_bps": 3.8,
-   "age_days": 1299.4,
-   "reason": "量能與歷史都達理想值, 缺一年驗證"
-  },
-  {
-   "symbol": "PEOPLE-USDT",
-   "vol24h_m": 14.0,
-   "spread_bps": 6.1,
-   "age_days": 1667.4,
-   "reason": "量能與歷史都達理想值, 缺一年驗證"
-  },
-  {
-   "symbol": "TAO-USDT",
-   "vol24h_m": 13.4,
-   "spread_bps": 0.5,
-   "age_days": 1031.6,
-   "reason": "已過一年驗證且流動性足, 只是還沒加進 D 池(可低成本升)"
-  },
-  {
-   "symbol": "TIA-USDT",
-   "vol24h_m": 13.1,
-   "spread_bps": 3.0,
-   "age_days": 1122.3,
-   "reason": "量能與歷史都達理想值, 缺一年驗證"
-  },
-  {
-   "symbol": "1INCH-USDT",
-   "vol24h_m": 12.9,
-   "spread_bps": 8.7,
-   "age_days": 1745.4,
-   "reason": "量能與歷史都達理想值, 缺一年驗證"
-  },
-  {
-   "symbol": "10000SATS-USDT",
-   "vol24h_m": 12.2,
-   "spread_bps": 41.1,
-   "age_days": 1109.6,
-   "reason": "量能與歷史都達理想值, 缺一年驗證"
-  },
-  {
-   "symbol": "ZRO-USDT",
-   "vol24h_m": 12.1,
-   "spread_bps": 0.9,
-   "age_days": 889.5,
-   "reason": "量能與歷史都達理想值, 缺一年驗證"
-  },
-  {
-   "symbol": "DYM-USDT",
-   "vol24h_m": 12.1,
-   "spread_bps": 8.8,
-   "age_days": 1023.8,
-   "reason": "量能與歷史都達理想值, 缺一年驗證"
-  },
-  {
-   "symbol": "ETHFI-USDT",
-   "vol24h_m": 11.8,
-   "spread_bps": 2.2,
-   "age_days": 983.5,
-   "reason": "量能與歷史都達理想值, 缺一年驗證"
-  },
-  {
-   "symbol": "BOME-USDT",
-   "vol24h_m": 11.7,
-   "spread_bps": 2.1,
-   "age_days": 986.6,
-   "reason": "量能與歷史都達理想值, 缺一年驗證"
-  },
-  {
-   "symbol": "KAS-USDT",
-   "vol24h_m": 10.6,
-   "spread_bps": 3.7,
-   "age_days": 1143.8,
-   "reason": "量能與歷史都達理想值, 缺一年驗證"
-  },
-  {
-   "symbol": "IMX-USDT",
-   "vol24h_m": 10.6,
-   "spread_bps": 10.8,
-   "age_days": 1725.4,
-   "reason": "量能與歷史都達理想值, 缺一年驗證"
-  },
-  {
-   "symbol": "WLD-USDT",
-   "vol24h_m": 10.3,
-   "spread_bps": 4.1,
-   "age_days": 1222.4,
-   "reason": "已過一年驗證且流動性足, 只是還沒加進 D 池(可低成本升)"
-  },
-  {
-   "symbol": "XAUT-USDT",
-   "vol24h_m": 10.1,
-   "spread_bps": 0.0,
-   "age_days": 602.4,
+   "symbol": "GALA-USDT",
+   "vol24h_m": 50.1,
+   "spread_bps": 7.3,
+   "age_days": 1720.4,
    "reason": "量能與歷史都達理想值, 缺一年驗證"
   },
   {
    "symbol": "TRB-USDT",
-   "vol24h_m": 10.1,
+   "vol24h_m": 49.8,
+   "spread_bps": 3.8,
+   "age_days": 1190.4,
+   "reason": "量能與歷史都達理想值, 缺一年驗證"
+  },
+  {
+   "symbol": "PEOPLE-USDT",
+   "vol24h_m": 48.1,
+   "spread_bps": 2.1,
+   "age_days": 1670.4,
+   "reason": "量能與歷史都達理想值, 缺一年驗證"
+  },
+  {
+   "symbol": "1000PEPE-USDT",
+   "vol24h_m": 45.0,
+   "spread_bps": 0.3,
+   "age_days": 1196.4,
+   "reason": "量能與歷史都達理想值, 缺一年驗證"
+  },
+  {
+   "symbol": "BLUR-USDT",
+   "vol24h_m": 43.4,
+   "spread_bps": 2.5,
+   "age_days": 1384.4,
+   "reason": "量能與歷史都達理想值, 缺一年驗證"
+  },
+  {
+   "symbol": "RUNE-USDT",
+   "vol24h_m": 42.3,
+   "spread_bps": 1.8,
+   "age_days": 1192.4,
+   "reason": "量能與歷史都達理想值, 缺一年驗證"
+  },
+  {
+   "symbol": "JASMY-USDT",
+   "vol24h_m": 39.2,
+   "spread_bps": 3.3,
+   "age_days": 1401.4,
+   "reason": "量能與歷史都達理想值, 缺一年驗證"
+  },
+  {
+   "symbol": "TIA-USDT",
+   "vol24h_m": 37.5,
+   "spread_bps": 3.0,
+   "age_days": 1125.3,
+   "reason": "量能與歷史都達理想值, 缺一年驗證"
+  },
+  {
+   "symbol": "APE-USDT",
+   "vol24h_m": 35.8,
+   "spread_bps": 14.5,
+   "age_days": 1719.4,
+   "reason": "量能與歷史都達理想值, 缺一年驗證"
+  },
+  {
+   "symbol": "TURBO-USDT",
+   "vol24h_m": 35.3,
+   "spread_bps": 7.0,
+   "age_days": 912.7,
+   "reason": "量能與歷史都達理想值, 缺一年驗證"
+  },
+  {
+   "symbol": "TAO-USDT",
+   "vol24h_m": 34.5,
+   "spread_bps": 0.5,
+   "age_days": 1034.6,
+   "reason": "已過一年驗證且流動性足, 只是還沒加進 D 池(可低成本升)"
+  },
+  {
+   "symbol": "HYPE-USDT",
+   "vol24h_m": 32.6,
+   "spread_bps": 0.1,
+   "age_days": 710.6,
+   "reason": "量能與歷史都達理想值, 缺一年驗證"
+  },
+  {
+   "symbol": "LDO-USDT",
+   "vol24h_m": 30.0,
+   "spread_bps": 4.3,
+   "age_days": 1589.4,
+   "reason": "量能與歷史都達理想值, 缺一年驗證"
+  },
+  {
+   "symbol": "NCSKNVDA2USD-USDT",
+   "vol24h_m": 28.8,
    "spread_bps": 0.7,
-   "age_days": 1187.4,
+   "age_days": 381.7,
+   "reason": "量能與歷史都達理想值, 缺一年驗證"
+  },
+  {
+   "symbol": "KAS-USDT",
+   "vol24h_m": 24.6,
+   "spread_bps": 3.8,
+   "age_days": 1146.8,
+   "reason": "量能與歷史都達理想值, 缺一年驗證"
+  },
+  {
+   "symbol": "JTO-USDT",
+   "vol24h_m": 24.2,
+   "spread_bps": 4.4,
+   "age_days": 1087.7,
+   "reason": "量能與歷史都達理想值, 缺一年驗證"
+  },
+  {
+   "symbol": "MEW-USDT",
+   "vol24h_m": 23.5,
+   "spread_bps": 3.4,
+   "age_days": 950.4,
+   "reason": "量能與歷史都達理想值, 缺一年驗證"
+  },
+  {
+   "symbol": "ETHFI-USDT",
+   "vol24h_m": 22.2,
+   "spread_bps": 2.4,
+   "age_days": 986.5,
+   "reason": "量能與歷史都達理想值, 缺一年驗證"
+  },
+  {
+   "symbol": "ZRO-USDT",
+   "vol24h_m": 21.6,
+   "spread_bps": 0.9,
+   "age_days": 892.5,
+   "reason": "量能與歷史都達理想值, 缺一年驗證"
+  },
+  {
+   "symbol": "FLOKI-USDT",
+   "vol24h_m": 20.1,
+   "spread_bps": 6.2,
+   "age_days": 1377.4,
+   "reason": "量能與歷史都達理想值, 缺一年驗證"
+  },
+  {
+   "symbol": "ICP-USDT",
+   "vol24h_m": 20.0,
+   "spread_bps": 5.2,
+   "age_days": 1859.4,
+   "reason": "量能與歷史都達理想值, 缺一年驗證"
+  },
+  {
+   "symbol": "WLD-USDT",
+   "vol24h_m": 19.8,
+   "spread_bps": 4.1,
+   "age_days": 1225.4,
+   "reason": "已過一年驗證且流動性足, 只是還沒加進 D 池(可低成本升)"
+  },
+  {
+   "symbol": "SEI-USDT",
+   "vol24h_m": 19.5,
+   "spread_bps": 2.7,
+   "age_days": 1202.4,
+   "reason": "量能與歷史都達理想值, 缺一年驗證"
+  },
+  {
+   "symbol": "CFX-USDT",
+   "vol24h_m": 19.2,
+   "spread_bps": 12.0,
+   "age_days": 1390.4,
+   "reason": "量能與歷史都達理想值, 缺一年驗證"
+  },
+  {
+   "symbol": "SUI-USDT",
+   "vol24h_m": 17.2,
+   "spread_bps": 1.5,
+   "age_days": 1307.4,
+   "reason": "量能與歷史都達理想值, 缺一年驗證"
+  },
+  {
+   "symbol": "DYM-USDT",
+   "vol24h_m": 16.3,
+   "spread_bps": 9.4,
+   "age_days": 1026.8,
+   "reason": "量能與歷史都達理想值, 缺一年驗證"
+  },
+  {
+   "symbol": "CRV-USDT",
+   "vol24h_m": 14.9,
+   "spread_bps": 5.9,
+   "age_days": 1749.4,
+   "reason": "量能與歷史都達理想值, 缺一年驗證"
+  },
+  {
+   "symbol": "10000SATS-USDT",
+   "vol24h_m": 14.9,
+   "spread_bps": 14.0,
+   "age_days": 1112.6,
+   "reason": "量能與歷史都達理想值, 缺一年驗證"
+  },
+  {
+   "symbol": "ENS-USDT",
+   "vol24h_m": 13.7,
+   "spread_bps": 3.0,
+   "age_days": 1741.4,
+   "reason": "量能與歷史都達理想值, 缺一年驗證"
+  },
+  {
+   "symbol": "BANANA-USDT",
+   "vol24h_m": 13.0,
+   "spread_bps": 4.0,
+   "age_days": 858.7,
+   "reason": "量能與歷史都達理想值, 缺一年驗證"
+  },
+  {
+   "symbol": "RENDER-USDT",
+   "vol24h_m": 12.9,
+   "spread_bps": 7.6,
+   "age_days": 856.7,
+   "reason": "量能與歷史都達理想值, 缺一年驗證"
+  },
+  {
+   "symbol": "ONDO-USDT",
+   "vol24h_m": 12.1,
+   "spread_bps": 3.6,
+   "age_days": 1044.5,
+   "reason": "已過一年驗證且流動性足, 只是還沒加進 D 池(可低成本升)"
+  },
+  {
+   "symbol": "AUCTION-USDT",
+   "vol24h_m": 11.9,
+   "spread_bps": 4.0,
+   "age_days": 1080.6,
+   "reason": "量能與歷史都達理想值, 缺一年驗證"
+  },
+  {
+   "symbol": "PENDLE-USDT",
+   "vol24h_m": 11.9,
+   "spread_bps": 0.9,
+   "age_days": 1222.4,
    "reason": "量能與歷史都達理想值, 缺一年驗證"
   },
   {
    "symbol": "JUP-USDT",
-   "vol24h_m": 9.7,
-   "spread_bps": 4.2,
-   "age_days": 1030.3,
+   "vol24h_m": 11.8,
+   "spread_bps": 4.0,
+   "age_days": 1033.3,
    "reason": "已過一年驗證且流動性足, 只是還沒加進 D 池(可低成本升)"
+  },
+  {
+   "symbol": "ORDI-USDT",
+   "vol24h_m": 11.5,
+   "spread_bps": 3.9,
+   "age_days": 1302.4,
+   "reason": "量能與歷史都達理想值, 缺一年驗證"
+  },
+  {
+   "symbol": "STRK-USDT",
+   "vol24h_m": 11.1,
+   "spread_bps": 3.4,
+   "age_days": 1013.5,
+   "reason": "量能與歷史都達理想值, 缺一年驗證"
   }
  ],
  "observe": [
   {
    "symbol": "NCCOGOLD2USD-USDT",
-   "vol24h_m": 567.4,
-   "is_nc": true,
-   "reason": "非加密: 只有 6 週歷史, 先蒐資料"
-  },
-  {
-   "symbol": "NCSINASDAQ1002USD-USDT",
-   "vol24h_m": 63.2,
+   "vol24h_m": 256.9,
    "is_nc": true,
    "reason": "非加密: 只有 6 週歷史, 先蒐資料"
   },
   {
    "symbol": "NCCOXAG2USD-USDT",
-   "vol24h_m": 22.8,
+   "vol24h_m": 19.1,
    "is_nc": true,
    "reason": "非加密: 只有 6 週歷史, 先蒐資料"
   },
   {
-   "symbol": "NCCO1OILWTI2USD-USDT",
-   "vol24h_m": 15.0,
-   "is_nc": true,
-   "reason": "非加密: 只有 6 週歷史, 先蒐資料"
-  },
-  {
-   "symbol": "NCCO1OILBRENT2USD-USDT",
-   "vol24h_m": 11.2,
-   "is_nc": true,
-   "reason": "非加密: 只有 6 週歷史, 先蒐資料"
-  },
-  {
-   "symbol": "NCFXEUR2USD-USDT",
-   "vol24h_m": 7.5,
+   "symbol": "NCSINASDAQ1002USD-USDT",
+   "vol24h_m": 18.4,
    "is_nc": true,
    "reason": "非加密: 只有 6 週歷史, 先蒐資料"
   },
   {
    "symbol": "NCSISP5002USD-USDT",
-   "vol24h_m": 7.5,
+   "vol24h_m": 14.1,
    "is_nc": true,
    "reason": "非加密: 只有 6 週歷史, 先蒐資料"
   },
   {
-   "symbol": "NCSKSKHYNIX2USD-USDT",
-   "vol24h_m": 14.2,
-   "is_nc": false,
-   "reason": "上市199天<365; 未驗證"
-  },
-  {
-   "symbol": "NCSKSOXL2USD-USDT",
-   "vol24h_m": 11.0,
-   "is_nc": false,
-   "reason": "上市219天<365; 未驗證"
-  },
-  {
-   "symbol": "JASMY-USDT",
+   "symbol": "STX-USDT",
    "vol24h_m": 9.7,
    "is_nc": false,
    "reason": "量9.7M<10M; 未驗證"
   },
   {
-   "symbol": "ATH-USDT",
+   "symbol": "BOME-USDT",
    "vol24h_m": 9.6,
    "is_nc": false,
    "reason": "量9.6M<10M; 未驗證"
   },
   {
-   "symbol": "TURBO-USDT",
-   "vol24h_m": 9.1,
+   "symbol": "NCSKSOXL2USD-USDT",
+   "vol24h_m": 9.4,
    "is_nc": false,
-   "reason": "量9.1M<10M; 未驗證"
+   "reason": "量9.4M<10M; 上市222天<365; 未驗證"
   },
   {
-   "symbol": "AUCTION-USDT",
+   "symbol": "FIGHTID-USDT",
+   "vol24h_m": 9.2,
+   "is_nc": false,
+   "reason": "量9.2M<10M; 上市312天<365; 未驗證"
+  },
+  {
+   "symbol": "WIF-USDT",
+   "vol24h_m": 8.5,
+   "is_nc": false,
+   "reason": "量8.5M<10M; 未驗證"
+  },
+  {
+   "symbol": "DYDX-USDT",
    "vol24h_m": 8.4,
    "is_nc": false,
    "reason": "量8.4M<10M; 未驗證"
   },
   {
-   "symbol": "BLESS-USDT",
-   "vol24h_m": 8.3,
+   "symbol": "ATH-USDT",
+   "vol24h_m": 7.2,
    "is_nc": false,
-   "reason": "量8.3M<10M; 未驗證"
+   "reason": "量7.2M<10M; 未驗證"
   },
   {
-   "symbol": "SEI-USDT",
-   "vol24h_m": 8.2,
-   "is_nc": false,
-   "reason": "量8.2M<10M; 未驗證"
-  },
-  {
-   "symbol": "JTO-USDT",
-   "vol24h_m": 8.0,
-   "is_nc": false,
-   "reason": "量8.0M<10M; 未驗證"
-  },
-  {
-   "symbol": "BANANA-USDT",
-   "vol24h_m": 7.9,
-   "is_nc": false,
-   "reason": "量7.9M<10M; 未驗證"
-  },
-  {
-   "symbol": "INIT-USDT",
-   "vol24h_m": 7.9,
-   "is_nc": false,
-   "reason": "量7.9M<10M; 未驗證"
-  },
-  {
-   "symbol": "STX-USDT",
-   "vol24h_m": 7.7,
-   "is_nc": false,
-   "reason": "量7.7M<10M; 未驗證"
-  },
-  {
-   "symbol": "BULLA-USDT",
-   "vol24h_m": 7.3,
-   "is_nc": false,
-   "reason": "量7.3M<10M; 上市80天<365; 未驗證"
-  },
-  {
-   "symbol": "DYDX-USDT",
-   "vol24h_m": 7.0,
-   "is_nc": false,
-   "reason": "量7.0M<10M; 未驗證"
-  },
-  {
-   "symbol": "FLOKI-USDT",
-   "vol24h_m": 6.8,
-   "is_nc": false,
-   "reason": "量6.8M<10M; 未驗證"
-  },
-  {
-   "symbol": "PENDLE-USDT",
+   "symbol": "NOT-USDT",
    "vol24h_m": 6.6,
    "is_nc": false,
    "reason": "量6.6M<10M; 未驗證"
   },
   {
-   "symbol": "PIEVERSE-USDT",
+   "symbol": "1INCH-USDT",
    "vol24h_m": 6.5,
    "is_nc": false,
    "reason": "量6.5M<10M; 未驗證"
   },
   {
-   "symbol": "STRK-USDT",
-   "vol24h_m": 6.5,
+   "symbol": "IMX-USDT",
+   "vol24h_m": 6.4,
    "is_nc": false,
-   "reason": "量6.5M<10M; 未驗證"
+   "reason": "量6.4M<10M; 未驗證"
   },
   {
-   "symbol": "NCSKANTHROPIC2USD-USDT",
-   "vol24h_m": 6.2,
-   "is_nc": false,
-   "reason": "量6.2M<10M; 上市186天<365; 未驗證"
-  },
-  {
-   "symbol": "SSV-USDT",
+   "symbol": "NCSKSNDK2USD-USDT",
    "vol24h_m": 6.1,
    "is_nc": false,
-   "reason": "量6.1M<10M; 未驗證"
+   "reason": "量6.1M<10M; 上市235天<365; 未驗證"
   },
   {
    "symbol": "ENA-USDT",
-   "vol24h_m": 5.6,
+   "vol24h_m": 5.9,
    "is_nc": false,
-   "reason": "量5.6M<10M; 未驗證"
+   "reason": "量5.9M<10M; 未驗證"
   },
   {
-   "symbol": "MMT-USDT",
-   "vol24h_m": 5.6,
+   "symbol": "COMP-USDT",
+   "vol24h_m": 5.9,
    "is_nc": false,
-   "reason": "量5.6M<10M; 未驗證"
+   "reason": "量5.9M<10M; 未驗證"
   },
   {
-   "symbol": "XMR-USDT",
-   "vol24h_m": 5.2,
+   "symbol": "ELSA-USDT",
+   "vol24h_m": 5.7,
    "is_nc": false,
-   "reason": "量5.2M<10M; 未驗證"
+   "reason": "量5.7M<10M; 上市314天<365; 未驗證"
   },
   {
-   "symbol": "WIF-USDT",
-   "vol24h_m": 5.1,
-   "is_nc": false,
-   "reason": "量5.1M<10M; 未驗證"
-  },
-  {
-   "symbol": "RENDER-USDT",
+   "symbol": "XAUT-USDT",
    "vol24h_m": 4.6,
    "is_nc": false,
    "reason": "量4.6M<10M; 未驗證"
   },
   {
-   "symbol": "MANTRA-USDT",
+   "symbol": "WLFI-USDT",
    "vol24h_m": 4.3,
    "is_nc": false,
-   "reason": "量4.3M<10M; 上市268天<365; 未驗證"
+   "reason": "量4.3M<10M; 未驗證"
   },
   {
-   "symbol": "ELSA-USDT",
-   "vol24h_m": 4.2,
+   "symbol": "NCSKANTHROPIC2USD-USDT",
+   "vol24h_m": 4.3,
    "is_nc": false,
-   "reason": "量4.2M<10M; 上市311天<365; 未驗證"
+   "reason": "量4.3M<10M; 上市189天<365; 未驗證"
   },
   {
-   "symbol": "NCSKSNDK2USD-USDT",
-   "vol24h_m": 4.1,
+   "symbol": "TAG-USDT",
+   "vol24h_m": 4.3,
    "is_nc": false,
-   "reason": "量4.1M<10M; 上市232天<365; 未驗證"
+   "reason": "量4.3M<10M; 未驗證"
   },
   {
-   "symbol": "NCSKSPCX2USD-USDT",
-   "vol24h_m": 3.9,
-   "is_nc": false,
-   "reason": "量3.9M<10M; 上市189天<365; 未驗證"
-  },
-  {
-   "symbol": "VVV-USDT",
+   "symbol": "1000BONK-USDT",
    "vol24h_m": 3.8,
    "is_nc": false,
    "reason": "量3.8M<10M; 未驗證"
   },
   {
-   "symbol": "RUNE-USDT",
-   "vol24h_m": 3.5,
+   "symbol": "BTW-USDT",
+   "vol24h_m": 3.8,
    "is_nc": false,
-   "reason": "量3.5M<10M; 未驗證"
+   "reason": "量3.8M<10M; 上市177天<365; 未驗證"
   },
   {
-   "symbol": "BIGTIME-USDT",
-   "vol24h_m": 3.5,
+   "symbol": "PUMP-USDT",
+   "vol24h_m": 3.8,
    "is_nc": false,
-   "reason": "量3.5M<10M; 未驗證"
+   "reason": "量3.8M<10M; 未驗證"
   },
   {
-   "symbol": "1000BONK-USDT",
-   "vol24h_m": 3.4,
+   "symbol": "BLESS-USDT",
+   "vol24h_m": 3.2,
    "is_nc": false,
-   "reason": "量3.4M<10M; 未驗證"
+   "reason": "量3.2M<10M; 未驗證"
   }
  ],
  "cost_vetoed": {},
