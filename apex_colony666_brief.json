@@ -1,6 +1,6 @@
 {
- "ts": "2026-12-06T14:20:05",
- "data_ts": "2026-12-06T14:20:01",
+ "ts": "2026-12-06T15:20:05",
+ "data_ts": "2026-12-06T15:20:01",
  "data_age_h": 0.0,
  "stale": false,
  "verdict": {
@@ -11,7 +11,7 @@
    "你有 12 件行動項目逾期",
    "巢健康度 0 低於 70",
    "你有事項今天到期",
-   "病蟻 2 隻(排程紅燈)",
+   "病蟻 3 隻(排程紅燈)",
    "巢健康度 0 低於 85",
    "你有事項 0 天內到期",
    "待決事項 0 天內自動裁決",
@@ -28,7 +28,7 @@
    "v": "0",
    "unit": "/100",
    "tone": "red",
-   "sub": "扣分: 病蟻 2 隻 -30、缺糧 礦機口糧 -5"
+   "sub": "扣分: 病蟻 3 隻 -45、缺糧 礦機口糧 -5"
   },
   {
    "k": "本月策略 R",
@@ -39,10 +39,10 @@
   },
   {
    "k": "蟻口出勤",
-   "v": "154/157",
-   "unit": "(98%)",
+   "v": "153/157",
+   "unit": "(97%)",
    "tone": "red",
-   "sub": "紅燈 3 隻: E 偵錯小組稽核、夜班 night1111、夜班 night1111"
+   "sub": "紅燈 4 隻: E 偵錯小組稽核、律(不變式蟻)、夜班 night1111"
   }
  ],
  "jesse": [
@@ -204,38 +204,37 @@
    "q": "金鑰輪換: ANTHROPIC_API_KEY 於 2026-11-28 到期(上次輪換 2026-06-01), 要不要換發?",
    "rec": "A"
   },
-  "line": "近 24 小時: 自動裁決 5 件、自動修復/回滾 0 件。下一個自動到期 D320(2026-12-05), 沒人異議就採建議 A。成形雷達: 成形中 541 檔／已成形 77 檔(全條件 77)(跨 5 市場; 宇宙 369 檔, 休市排除 542)。預言帳：2070 則前瞻在等結算、持牌 17／預言者 564。消息：近 24h 672 則／高重要 4 則／最新一則「Australian Dollar (AUD) - Monoova Fundin」(來源 1 個停抓中)｜實證：23 類消息裡 1 類會動價格、8 類不會、14 類樣本不足(事件 n=743)｜川普：近 24h 16 則發言、提到 NVDA×7／META×3／EWT×1、淨多空 +1.0。今日事件：0 件(無)／黑窗中：否。影子: 追蹤中 3613 單／已結 4012 單(live 4012＋登記日回填 0)／172 個規格在追；最接近晉升的 cS_rsi>=75+ema_rel<0|TP6R(crypto) 已達 n=39 EV=+2.954R，且贏隨機 p95（已建晉升待決）。現役前瞻(役, 2026-09-01 起): B1 n=12 EV-0.628、TL n=16 EV+0.040、MRS n=107 EV+0.052、SC1 n=114 EV-0.254、SC3 n=537 EV-0.302；最差 B1(-0.628R)、最好 MRS(+0.052R)；合計 786 筆 EV-0.245R(樣本只有兩週、同一 regime, 不能當三年樣本外的反證)。下架影子(汰): 前瞻 n=1、淨EV+4.354R、可交易率 25%(1/4)。",
+  "line": "近 24 小時: 自動裁決 5 件、自動修復/回滾 0 件。下一個自動到期 D320(2026-12-05), 沒人異議就採建議 A。成形雷達: 成形中 439 檔／已成形 166 檔(全條件 166)(跨 4 市場; 宇宙 369 檔, 休市排除 542)。預言帳：2084 則前瞻在等結算、持牌 17／預言者 564。消息：近 24h 692 則／高重要 4 則／最新一則「Australian Dollar (AUD) - Monoova Fundin」(來源 1 個停抓中)｜實證：23 類消息裡 1 類會動價格、8 類不會、14 類樣本不足(事件 n=743)｜川普：近 24h 15 則發言、提到 NVDA×6／META×3／EWT×1、淨多空 +1.0。今日事件：0 件(無)／黑窗中：否。影子: 追蹤中 3498 單／已結 4129 單(live 4129＋登記日回填 0)／179 個規格在追；最接近晉升的 cS_rsi>=75+ema_rel<0|TP6R(crypto) 已達 n=39 EV=+2.954R，且贏隨機 p95（已建晉升待決）。現役前瞻(役, 2026-09-01 起): B1 n=12 EV-0.628、TL n=16 EV+0.040、MRS n=107 EV+0.052、SC1 n=114 EV-0.254、SC3 n=537 EV-0.302；最差 B1(-0.628R)、最好 MRS(+0.052R)；合計 786 筆 EV-0.245R(樣本只有兩週、同一 regime, 不能當三年樣本外的反證)。下架影子(汰): 前瞻 n=1、淨EV+4.354R、可交易率 25%(1/4)。",
   "radar": {
-   "forming": 541,
-   "fired": 77,
-   "fired_full": 77,
+   "forming": 439,
+   "fired": 166,
+   "fired_full": 166,
    "markets": [
     "commodity",
     "crypto",
-    "fx",
     "index",
     "stock"
    ],
    "universe_fresh": 369,
    "stale_excluded": 542,
-   "ts_utc": "2026-12-06T05:35",
+   "ts_utc": "2026-12-06T06:35",
    "age_h": 0.8
   },
   "forecast": {
-   "pending": 2070,
+   "pending": 2084,
    "licensed": 17,
    "forecasters": 564,
-   "n_forecasts": 108760,
-   "n_resolved": 106690,
-   "asOf": "2026-12-06T05:40:37"
+   "n_forecasts": 108810,
+   "n_resolved": 106726,
+   "asOf": "2026-12-06T06:40:37"
   },
   "shadow": {
-   "n_open": 3613,
-   "n_closed": 4012,
-   "n_live": 4012,
+   "n_open": 3498,
+   "n_closed": 4129,
+   "n_live": 4129,
    "n_post_reg": 0,
    "n_backfill": 0,
-   "n_specs": 172,
+   "n_specs": 179,
    "best": {
     "spec": "cS_rsi>=75+ema_rel<0|TP6R",
     "market": "crypto",
@@ -252,7 +251,7 @@
      "n_live": 39,
      "n_post_reg": 0,
      "ev": 2.9537,
-     "random_z": 2.58,
+     "random_z": 2.54,
      "to_promo_n": 0,
      "eta": null,
      "beats_p95": true
@@ -283,18 +282,18 @@
     }
    ],
    "eta_promo": null,
-   "opens_per_day": 535.1,
+   "opens_per_day": 535.2,
    "rate_days": 14,
-   "ts_utc": "2026-12-06T05:40"
+   "ts_utc": "2026-12-06T06:40"
   },
   "news": {
-   "n_24h": 672,
+   "n_24h": 692,
    "n_hi": 4,
    "by_category": {
-    "crypto": 277,
-    "stock": 116,
-    "commodity_fx": 215,
-    "macro": 64
+    "crypto": 281,
+    "stock": 115,
+    "commodity_fx": 230,
+    "macro": 66
    },
    "sources_green": 39,
    "sources_red": 1,
@@ -304,7 +303,7 @@
     "src": "kraken_status",
     "ts": "2026-12-05T14:06:53Z"
    },
-   "run_at": "2026-12-06T06:18:01",
+   "run_at": "2026-12-06T07:18:01",
    "impact": {
     "line": "｜實證：23 類消息裡 1 類會動價格、8 類不會、14 類樣本不足(事件 n=743)",
     "n_topics": 23,
@@ -318,13 +317,13 @@
     "ts": "2026-12-05T20:30:28"
    },
    "trump": {
-    "line": "｜川普：近 24h 16 則發言、提到 NVDA×7／META×3／EWT×1、淨多空 +1.0",
-    "n_24h": 16,
+    "line": "｜川普：近 24h 15 則發言、提到 NVDA×6／META×3／EWT×1、淨多空 +1.0",
+    "n_24h": 15,
     "net_long_24h": 1.0,
     "top_symbols": [
      {
       "symbol": "NVDA",
-      "n": 7,
+      "n": 6,
       "net": 0.0,
       "long": 0,
       "short": 0
@@ -358,7 +357,7 @@
       "short": 0
      }
     ],
-    "run_at": "2026-12-06T06:09:01"
+    "run_at": "2026-12-06T07:09:01"
    }
   },
   "calendar": {
@@ -370,13 +369,13 @@
    "blackout_event": null,
    "blackout_markets": [],
    "head": null,
-   "age_h": 4.0,
-   "ts": "2026-12-06T02:20:02"
+   "age_h": 1.0,
+   "ts": "2026-12-06T06:20:02"
   },
   "live_shadow": {
    "window": {
     "from": "2026-09-01",
-    "to": "2026-12-06T05:45"
+    "to": "2026-12-06T06:45"
    },
    "n_closed": 786,
    "n_open": 65,
@@ -388,7 +387,7 @@
     "pf": 0.667,
     "sum_r": -192.639
    },
-   "ts": "2026-12-06T05:45",
+   "ts": "2026-12-06T06:45",
    "per": {
     "B1": {
      "n": 12,
@@ -454,12 +453,12 @@
     "funding_missing": 0
    },
    "n_open": 0,
-   "ts": "2026-12-06T06:10:11Z"
+   "ts": "2026-12-06T07:10:09Z"
   }
  },
  "north_star": {
   "ts": "2026-12-06T08:00:03",
-  "age_h": 6.3,
+  "age_h": 7.3,
   "stale": false,
   "risk_light": "green",
   "risk_why": "三項都在門檻內",
@@ -525,11 +524,11 @@
   "nest": "queen_weight 鏈內 nest",
   "actions": "actions.json",
   "decisions": "decisions.json",
-  "attendance": "supervision_state.json @ 2026-12-06T06:05",
+  "attendance": "supervision_state.json @ 2026-12-06T07:05",
   "events": "events.jsonl",
   "month_r": "tama-trading/tama_memory.json 實彈帳本(B1 + TL/SC/MRS/AUTO)",
-  "calendar": "calendar_board.json @ 2026-12-06T02:20:02",
-  "news": "news_board.json @ 2026-12-06T06:18:01",
+  "calendar": "calendar_board.json @ 2026-12-06T06:20:02",
+  "news": "news_board.json @ 2026-12-06T07:18:01",
   "north_star": "goal_state.json @ 2026-12-06T08:00:03",
   "rules": "brief_rules.json v1.0"
  },
