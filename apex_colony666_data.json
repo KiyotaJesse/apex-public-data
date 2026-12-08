@@ -2340,7 +2340,7 @@
 "n": "礦機口糧",
 "v": 0.1,
 "ok": false,
-"k": "233h",
+"k": "234h",
 "t": "上輪 11-29 05:36 掃畢 · 名冊容忍 174h(每週日 04:00 開工), 電腦休眠會斷糧"
 },
 {
@@ -2353,7 +2353,7 @@
 {
 "n": "API 餘額",
 "v": 0.0,
-"t": "餘額耗盡(canary 400) · AI 功能停擺, 交易不受影響 · 14 小時前補貨 · 哨兵每日 08:20 探餘額",
+"t": "餘額耗盡(canary 400) · AI 功能停擺, 交易不受影響 · 15 小時前補貨 · 哨兵每日 08:20 探餘額",
 "ok": false,
 "k": "耗盡",
 "mute": true
@@ -3553,7 +3553,7 @@
 }
 },
 "alerts": {
-"ts": "12-08T22:04",
+"ts": "12-08T22:49",
 "top": "",
 "events": [],
 "stale": false
@@ -5841,6 +5841,31 @@
 ],
 "board": [
 {
+"ts": "2026-12-08T23:10:32+08:00",
+"who": "蟻",
+"t": "汰/binance_leg: 3 件事件結算不出來(可結算分母 17) -- G"
+},
+{
+"ts": "2026-12-08T22:55:12+08:00",
+"who": "蟻",
+"t": "汰/binance_leg: 3 件事件結算不出來(可結算分母 17) -- G"
+},
+{
+"ts": "2026-12-08T22:48:17+08:00",
+"who": "蟻",
+"t": "[聞] 重要度 70 stock/geopolitical TARIFF | C"
+},
+{
+"ts": "2026-12-08T22:40:12+08:00",
+"who": "蟻",
+"t": "汰/binance_leg: 3 件事件結算不出來(可結算分母 17) -- G"
+},
+{
+"ts": "2026-12-08T22:25:12+08:00",
+"who": "蟻",
+"t": "汰/binance_leg: 3 件事件結算不出來(可結算分母 17) -- G"
+},
+{
 "ts": "2026-12-08T22:10:12+08:00",
 "who": "蟻",
 "t": "汰/binance_leg: 3 件事件結算不出來(可結算分母 17) -- G"
@@ -5874,31 +5899,6 @@
 "ts": "2026-12-08T21:40:11+08:00",
 "who": "蟻",
 "t": "汰/binance_leg: 3 件事件結算不出來(可結算分母 17) -- G"
-},
-{
-"ts": "2026-12-08T21:33:10+08:00",
-"who": "蟻",
-"t": "[聞] 重要度 80 macro/inflation_print CPI | P"
-},
-{
-"ts": "2026-12-08T21:33:10+08:00",
-"who": "蟻",
-"t": "[聞] 重要度 74 commodity_fx/regulation_enfor"
-},
-{
-"ts": "2026-12-08T21:25:13+08:00",
-"who": "蟻",
-"t": "汰/binance_leg: 3 件事件結算不出來(可結算分母 17) -- G"
-},
-{
-"ts": "2026-12-08T21:10:12+08:00",
-"who": "蟻",
-"t": "汰/binance_leg: 3 件事件結算不出來(可結算分母 17) -- G"
-},
-{
-"ts": "2026-12-08T21:05:29+08:00",
-"who": "蟻",
-"t": "恢復正常: red:gha_ci_apex"
 }
 ],
 "autonomy": {
@@ -6045,7 +6045,7 @@
 "blocked_on_jesse": []
 },
 "ledgers": {
-"asOf": "2026-12-08T22:20:02",
+"asOf": "2026-12-08T23:20:02",
 "judge": {
 "run_at": "2026-12-08T08:14:39",
 "src": "outcomes",
@@ -6212,22 +6212,22 @@
 "h24": {
 "crit": 0,
 "warn": 121,
-"info": 98,
+"info": 99,
 "suppressed": 99,
-"n": 219
+"n": 220
 },
 "d7": {
 "crit": 0,
-"warn": 568,
-"info": 364,
-"suppressed": 468,
-"n": 932
+"warn": 572,
+"info": 365,
+"suppressed": 472,
+"n": 937
 },
 "top_keys": [
 {
 "source": "delist_shadow",
 "key": "delist_shadow_binance_gap",
-"n": 440
+"n": 444
 },
 {
 "source": "news_collector",
@@ -6252,6 +6252,46 @@
 ],
 "latest": [
 {
+"ts": "2026-12-08T23:10",
+"source": "delist_shadow",
+"key": "delist_shadow_binance_gap",
+"level": "warn",
+"suppressed": true,
+"text": "汰/binance_leg: 3 件事件結算不出來(可結算分母 17) -- GLMR-USDT, QUICK-USDT"
+},
+{
+"ts": "2026-12-08T22:55",
+"source": "delist_shadow",
+"key": "delist_shadow_binance_gap",
+"level": "warn",
+"suppressed": true,
+"text": "汰/binance_leg: 3 件事件結算不出來(可結算分母 17) -- GLMR-USDT, QUICK-USDT"
+},
+{
+"ts": "2026-12-08T22:48",
+"source": "news_collector",
+"key": "hi_geopolitical_TARIFF",
+"level": "info",
+"suppressed": false,
+"text": "[聞] 重要度 70 stock/geopolitical TARIFF | Canada’s trade surplu"
+},
+{
+"ts": "2026-12-08T22:40",
+"source": "delist_shadow",
+"key": "delist_shadow_binance_gap",
+"level": "warn",
+"suppressed": true,
+"text": "汰/binance_leg: 3 件事件結算不出來(可結算分母 17) -- GLMR-USDT, QUICK-USDT"
+},
+{
+"ts": "2026-12-08T22:25",
+"source": "delist_shadow",
+"key": "delist_shadow_binance_gap",
+"level": "warn",
+"suppressed": true,
+"text": "汰/binance_leg: 3 件事件結算不出來(可結算分母 17) -- GLMR-USDT, QUICK-USDT"
+},
+{
 "ts": "2026-12-08T22:10",
 "source": "delist_shadow",
 "key": "delist_shadow_binance_gap",
@@ -6274,72 +6314,18 @@
 "level": "warn",
 "suppressed": true,
 "text": "汰/binance_leg: 3 件事件結算不出來(可結算分母 17) -- GLMR-USDT, QUICK-USDT"
-},
-{
-"ts": "2026-12-08T21:48",
-"source": "news_collector",
-"key": "hi_regulation_enforcement_CAT",
-"level": "info",
-"suppressed": false,
-"text": "[聞] 重要度 85 stock/regulation_enforcement CAT·SEC | SEC Issues"
-},
-{
-"ts": "2026-12-08T21:48",
-"source": "news_collector",
-"key": "hi_regulation_enforcement_SEC",
-"level": "info",
-"suppressed": false,
-"text": "[聞] 重要度 74 stock/regulation_enforcement SEC | SEC Charges 26"
-},
-{
-"ts": "2026-12-08T21:48",
-"source": "news_collector",
-"key": "hi_other_SUI",
-"level": "info",
-"suppressed": false,
-"text": "[聞] 重要度 70 stock/other SUI | 8-K/A - SUI Group Holdings Ltd."
-},
-{
-"ts": "2026-12-08T21:40",
-"source": "delist_shadow",
-"key": "delist_shadow_binance_gap",
-"level": "warn",
-"suppressed": true,
-"text": "汰/binance_leg: 3 件事件結算不出來(可結算分母 17) -- GLMR-USDT, QUICK-USDT"
-},
-{
-"ts": "2026-12-08T21:33",
-"source": "news_collector",
-"key": "hi_inflation_print_CPI",
-"level": "info",
-"suppressed": false,
-"text": "[聞] 重要度 80 macro/inflation_print CPI | Personal Income and O"
 }
 ]
 },
 "forecast": {
-"asOf": "2026-12-08T13:40:34",
-"n_forecasts": 111883,
-"n_prospective_total": 102633,
+"asOf": "2026-12-08T14:40:34",
+"n_forecasts": 111937,
+"n_prospective_total": 102715,
 "n_backfill_total": 57,
-"licensed": 14,
+"licensed": 15,
 "n_rows": 567,
 "expected_null_licensed": 56.7,
 "rows": [
-{
-"who": "formation_radar:cS_rsi>=65+ema_rel<0+impact>=1|TP6R",
-"type": "direction",
-"market": "si",
-"n_pro": 18,
-"n_bf": 0,
-"hit_rate": 0.6111,
-"voice_rate": 0.6694,
-"shrunk_skill": 0.1914,
-"p_fam": 1.0,
-"licensed": false,
-"event_driven": true,
-"blocked": "前瞻樣本不足（n_prospective=18 < 50）"
-},
 {
 "who": "formation_radar:cS_cvd_div>=0.3+atr_r>=1.2+cvd_z<=-1|TP3R",
 "type": "direction",
@@ -6347,12 +6333,26 @@
 "n_pro": 62,
 "n_bf": 0,
 "hit_rate": 0.6452,
-"voice_rate": 0.5821,
+"voice_rate": 0.5826,
 "shrunk_skill": 0.2139,
 "p_fam": 0.172042,
 "licensed": false,
 "event_driven": true,
 "blocked": "族內多重性校正後不顯著（p_fam=0.172042，m=526）"
+},
+{
+"who": "formation_radar:cS_rsi>=65+ema_rel<0+impact>=1|TP6R",
+"type": "direction",
+"market": "si",
+"n_pro": 18,
+"n_bf": 0,
+"hit_rate": 0.6111,
+"voice_rate": 0.6683,
+"shrunk_skill": 0.1864,
+"p_fam": 1.0,
+"licensed": false,
+"event_driven": true,
+"blocked": "前瞻樣本不足（n_prospective=18 < 50）"
 },
 {
 "who": "formation_radar:cS_cvd_div>=0.3+atr_r>=1.2|TP6R",
@@ -6361,7 +6361,7 @@
 "n_pro": 135,
 "n_bf": 0,
 "hit_rate": 0.5778,
-"voice_rate": 0.7375,
+"voice_rate": 0.7377,
 "shrunk_skill": 0.1687,
 "p_fam": 0.023644,
 "licensed": true,
@@ -6375,12 +6375,26 @@
 "n_pro": 62,
 "n_bf": 0,
 "hit_rate": 0.6452,
-"voice_rate": 0.5799,
+"voice_rate": 0.5804,
 "shrunk_skill": 0.2139,
 "p_fam": 0.172042,
 "licensed": false,
 "event_driven": true,
 "blocked": "族內多重性校正後不顯著（p_fam=0.172042，m=526）"
+},
+{
+"who": "formation_radar:cS_cvd_div>=0.5+ema_rel<0+atr_r>=1.2|TP4R",
+"type": "direction",
+"market": "co",
+"n_pro": 11,
+"n_bf": 0,
+"hit_rate": 0.8182,
+"voice_rate": 0.3744,
+"shrunk_skill": 0.3179,
+"p_fam": 1.0,
+"licensed": false,
+"event_driven": true,
+"blocked": "前瞻樣本不足（n_prospective=11 < 50）"
 },
 {
 "who": "formation_radar:cS_rsi>=70+ema_rel<0|TP6R",
@@ -6389,12 +6403,26 @@
 "n_pro": 141,
 "n_bf": 0,
 "hit_rate": 0.5816,
-"voice_rate": 0.9163,
-"shrunk_skill": 0.1323,
-"p_fam": 0.459045,
+"voice_rate": 0.9164,
+"shrunk_skill": 0.1296,
+"p_fam": 0.569016,
 "licensed": false,
 "event_driven": true,
-"blocked": "族內多重性校正後不顯著（p_fam=0.459045，m=526）"
+"blocked": "族內多重性校正後不顯著（p_fam=0.569016，m=526）"
+},
+{
+"who": "formation_radar:cS_cvd_div>=0.5+ema_rel<0+atr_r>=1.2|TP6R",
+"type": "direction",
+"market": "co",
+"n_pro": 11,
+"n_bf": 0,
+"hit_rate": 0.8182,
+"voice_rate": 0.3664,
+"shrunk_skill": 0.3179,
+"p_fam": 1.0,
+"licensed": false,
+"event_driven": true,
+"blocked": "前瞻樣本不足（n_prospective=11 < 50）"
 },
 {
 "who": "formation_radar:cS_cvd_div>=0.3+atr_r>=1.2|TP6R",
@@ -6403,40 +6431,12 @@
 "n_pro": 1031,
 "n_bf": 0,
 "hit_rate": 0.6052,
-"voice_rate": 0.7375,
-"shrunk_skill": 0.1534,
+"voice_rate": 0.7377,
+"shrunk_skill": 0.153,
 "p_fam": 0.0,
 "licensed": true,
 "event_driven": true,
 "blocked": ""
-},
-{
-"who": "formation_radar:cS_cvd_div>=0.5+ema_rel<0+atr_r>=1.2|TP4R",
-"type": "direction",
-"market": "co",
-"n_pro": 10,
-"n_bf": 0,
-"hit_rate": 0.8,
-"voice_rate": 0.3719,
-"shrunk_skill": 0.3013,
-"p_fam": 1.0,
-"licensed": false,
-"event_driven": true,
-"blocked": "前瞻樣本不足（n_prospective=10 < 50）"
-},
-{
-"who": "formation_radar:cS_cvd_div>=0.5+ema_rel<0+atr_r>=1.2|TP6R",
-"type": "direction",
-"market": "co",
-"n_pro": 10,
-"n_bf": 0,
-"hit_rate": 0.8,
-"voice_rate": 0.3639,
-"shrunk_skill": 0.3013,
-"p_fam": 1.0,
-"licensed": false,
-"event_driven": true,
-"blocked": "前瞻樣本不足（n_prospective=10 < 50）"
 },
 {
 "who": "formation_radar:MRS",
@@ -6445,7 +6445,7 @@
 "n_pro": 164,
 "n_bf": 0,
 "hit_rate": 0.7073,
-"voice_rate": 0.405,
+"voice_rate": 0.4053,
 "shrunk_skill": 0.2488,
 "p_fam": 0.0,
 "licensed": true,
@@ -6456,15 +6456,29 @@
 "who": "formation_radar:cS_rsi>=75+ema_rel<0|TP4R",
 "type": "direction",
 "market": "co",
-"n_pro": 469,
+"n_pro": 470,
 "n_bf": 0,
-"hit_rate": 0.6162,
-"voice_rate": 0.8395,
-"shrunk_skill": 0.1069,
-"p_fam": 0.001042,
+"hit_rate": 0.617,
+"voice_rate": 0.8396,
+"shrunk_skill": 0.1122,
+"p_fam": 0.000523,
 "licensed": true,
 "event_driven": true,
 "blocked": ""
+},
+{
+"who": "formation_radar:cS_brk_low25<0+ema_rel<0+vol_r>=1.5|TP3R",
+"type": "direction",
+"market": "fx",
+"n_pro": 6,
+"n_bf": 0,
+"hit_rate": 0.8333,
+"voice_rate": 0.2942,
+"shrunk_skill": 0.2978,
+"p_fam": 1.0,
+"licensed": false,
+"event_driven": true,
+"blocked": "前瞻樣本不足（n_prospective=6 < 50）"
 },
 {
 "who": "formation_radar:cS_cvd_div>=0.5+atr_r>=1.2|TP3R",
@@ -6473,22 +6487,8 @@
 "n_pro": 65,
 "n_bf": 0,
 "hit_rate": 0.5538,
-"voice_rate": 0.6182,
+"voice_rate": 0.6186,
 "shrunk_skill": 0.1348,
-"p_fam": 1.0,
-"licensed": false,
-"event_driven": true,
-"blocked": "族內多重性校正後不顯著（p_fam=1.0，m=526）"
-},
-{
-"who": "formation_radar:cS_rsi>=65+ema_rel<0+impact>=1|TP6R",
-"type": "direction",
-"market": "fx",
-"n_pro": 103,
-"n_bf": 0,
-"hit_rate": 0.5049,
-"voice_rate": 0.6694,
-"shrunk_skill": 0.1156,
 "p_fam": 1.0,
 "licensed": false,
 "event_driven": true,
@@ -7179,32 +7179,32 @@
 "alerts": {
 "n": "警報",
 "h": 1,
-"ts": "2026-12-08T22:04:54+08:00"
+"ts": "2026-12-08T22:49:55+08:00"
 },
 "sick": {
 "n": "病蟻",
 "h": 1,
-"ts": "2026-12-08T22:05:02+08:00"
+"ts": "2026-12-08T23:05:02+08:00"
 },
 "pantry": {
 "n": "糧倉",
 "h": 1,
-"ts": "2026-12-08T22:05:02+08:00"
+"ts": "2026-12-08T23:05:02+08:00"
 },
 "health": {
 "n": "巢健康",
 "h": 1,
-"ts": "2026-12-08T22:05:02+08:00"
+"ts": "2026-12-08T23:05:02+08:00"
 },
 "decisions": {
 "n": "待裁",
 "h": 1,
-"ts": "2026-12-08T22:20:01+08:00"
+"ts": "2026-12-08T23:20:01+08:00"
 },
 "market": {
 "n": "BTC/持倉",
 "h": 1,
-"ts": "2026-12-08T22:13:16+08:00"
+"ts": "2026-12-08T23:13:28+08:00"
 },
 "weather": {
 "n": "巢外天氣",
@@ -7214,17 +7214,17 @@
 "strategies": {
 "n": "策略蟻",
 "h": 1,
-"ts": "2026-12-08T22:20:01+08:00"
+"ts": "2026-12-08T23:20:01+08:00"
 },
 "ledgers": {
 "n": "成績單",
 "h": 1,
-"ts": "2026-12-08T22:20:01+08:00"
+"ts": "2026-12-08T23:20:01+08:00"
 },
 "board": {
 "n": "留言板",
 "h": 1,
-"ts": "2026-12-08T22:20:01+08:00"
+"ts": "2026-12-08T23:20:01+08:00"
 },
 "mine": {
 "n": "礦機",
@@ -7244,7 +7244,7 @@
 "notes": {
 "n": "便利貼",
 "h": 1,
-"ts": "2026-12-08T22:20:04+08:00"
+"ts": "2026-12-08T23:20:03+08:00"
 },
 "autonomy": {
 "n": "自治儀表",
@@ -7252,7 +7252,7 @@
 "ts": "2026-09-14T00:00:00+08:00"
 }
 },
-"live_ts": "2026-12-08T22:20:01+08:00",
+"live_ts": "2026-12-08T23:20:01+08:00",
 "notes": [
 {
 "id": "gate",
@@ -7265,7 +7265,7 @@
 "stale": false,
 "hash": "ca3e2303e96f",
 "last_changed": "2026-09-26T01:24:17+08:00",
-"shown_at": "2026-12-08T22:20:04+08:00"
+"shown_at": "2026-12-08T23:20:03+08:00"
 },
 {
 "id": "queen",
@@ -7278,20 +7278,20 @@
 "stale": true,
 "hash": "efdec35e61aa",
 "last_changed": "2026-11-29T06:20:04+08:00",
-"shown_at": "2026-12-08T22:20:04+08:00"
+"shown_at": "2026-12-08T23:20:03+08:00"
 },
 {
 "id": "worker",
 "d": "深度 -1m · 工蟻房",
 "kind": "live",
 "text": "覓食隊誠實紀錄:近 30 天搬回 +0.0R(0 趟),近 90 天 -5.1R(30 趟,帳本最早只記到 09-19)。其中 AUTO -4.4R/25、B1 -4.6R/3、TL +3.9R/2。現在所有覓食門都關著。",
-"ts": "2026-12-08T22:20:01+08:00",
+"ts": "2026-12-08T23:20:01+08:00",
 "period_h": 1,
 "src": "tama_memory.json(D 帳本) · tama_config.json",
 "stale": false,
 "hash": "f5128b11a12c",
 "last_changed": "2026-12-02T20:20:03+08:00",
-"shown_at": "2026-12-08T22:20:04+08:00"
+"shown_at": "2026-12-08T23:20:03+08:00"
 },
 {
 "id": "clinic",
@@ -7304,7 +7304,7 @@
 "stale": false,
 "hash": "c21ad7845daa",
 "last_changed": "2026-09-26T01:24:17+08:00",
-"shown_at": "2026-12-08T22:20:04+08:00"
+"shown_at": "2026-12-08T23:20:03+08:00"
 },
 {
 "id": "collapse",
@@ -7317,7 +7317,7 @@
 "stale": false,
 "hash": "7c0d5a1a19b2",
 "last_changed": "2026-09-26T01:24:17+08:00",
-"shown_at": "2026-12-08T22:20:04+08:00"
+"shown_at": "2026-12-08T23:20:03+08:00"
 },
 {
 "id": "darkroom",
@@ -7330,7 +7330,7 @@
 "stale": false,
 "hash": "ee4e9754f2c7",
 "last_changed": "2026-09-26T01:24:17+08:00",
-"shown_at": "2026-12-08T22:20:04+08:00"
+"shown_at": "2026-12-08T23:20:03+08:00"
 },
 {
 "id": "fungus",
@@ -7343,7 +7343,7 @@
 "stale": false,
 "hash": "72f3c702fc5e",
 "last_changed": "2026-12-08T00:20:10+08:00",
-"shown_at": "2026-12-08T22:20:04+08:00"
+"shown_at": "2026-12-08T23:20:03+08:00"
 },
 {
 "id": "grave",
@@ -7356,7 +7356,7 @@
 "stale": false,
 "hash": "792ac6c5e174",
 "last_changed": "2026-10-19T23:20:04+08:00",
-"shown_at": "2026-12-08T22:20:04+08:00"
+"shown_at": "2026-12-08T23:20:03+08:00"
 },
 {
 "id": "face",
@@ -7369,25 +7369,25 @@
 "stale": true,
 "hash": "0f98d98a29ee",
 "last_changed": "2026-12-01T00:20:05+08:00",
-"shown_at": "2026-12-08T22:20:04+08:00"
+"shown_at": "2026-12-08T23:20:03+08:00"
 },
 {
 "id": "weekly",
-"d": "巢口公告 · 本週新事 · 7/8",
+"d": "巢口公告 · 本週新事 · 8/8",
 "kind": "rotate",
-"text": "裁蟻自動拍板 D356:瘦身提案: 信心度引擎(巡/潛/風/探 四感官蟻機械化身)(task_confidenc…——採「降頻為每日一次」。(12-06)",
-"ts": "2026-12-08T22:20:04+08:00",
+"text": "裁蟻自動拍板 D340:非加密 美股 市場組合 cS_cvd_div&gt;=0.3+vol_r&gt;=1.5+cvd_z…——採「先影子 30 天(成形雷達 fired-&gt;outcome…」。(12-05)",
+"ts": "2026-12-08T23:20:03+08:00",
 "period_h": 24,
 "src": "decisions.json",
 "stale": false,
 "hash": "0c572b6ed3a1",
 "last_changed": "2026-12-06T08:20:06+08:00",
-"shown_at": "2026-12-08T22:20:04+08:00"
+"shown_at": "2026-12-08T23:20:03+08:00"
 }
 ],
 "roster": {
 "v": 1,
-"ts": "2026-12-08T22:20:04+08:00",
+"ts": "2026-12-08T23:20:03+08:00",
 "n": 158,
 "depts": [
 {
