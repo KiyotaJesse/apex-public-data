@@ -1,10 +1,10 @@
 {
- "ts": "2026-12-09T15:50:53+00:00",
+ "ts": "2026-12-09T15:51:47+00:00",
  "total": 96,
  "ok": 92,
  "bad": 1,
  "pending": 0,
- "need_you": 33,
+ "need_you": 10,
  "items": [
   {
    "id": "queen_weight",
@@ -38,7 +38,7 @@
    "purpose": "照冊對帳全系統; 更新監督台頁面資料; 每天一則日報 + 新異常才推播",
    "cadence": "每小時",
    "state": "ok",
-   "detail": "46 分鐘前",
+   "detail": "47 分鐘前",
    "last": "2026-12-09T15:05:01",
    "next": "2026-12-09T16:05:00"
   },
@@ -50,7 +50,7 @@
    "purpose": "15 個策略變體離線並行回測, 找現役策略的改良版",
    "cadence": "每週三 09:30",
    "state": "ok",
-   "detail": "14.3 小時前",
+   "detail": "14.4 小時前",
    "last": "2026-12-09T01:30:00",
    "next": "2026-12-16T01:30:00"
   },
@@ -74,7 +74,7 @@
    "purpose": "每月 5-15 日盯營收公告",
    "cadence": "每日 09:30 +每 3 小時",
    "state": "ok",
-   "detail": "2.3 小時前",
+   "detail": "2.4 小時前",
    "last": "2026-12-09T13:30:01",
    "next": "2026-12-10T01:30:00"
   },
@@ -134,7 +134,7 @@
    "purpose": "手繪四條件型態 long_immediate 在台/港/日股的前進樣本追蹤(參數凍結, 只累積新訊號不重算歷史)",
    "cadence": "每週三 10:30",
    "state": "ok",
-   "detail": "13.3 小時前",
+   "detail": "13.4 小時前",
    "last": "2026-12-09T02:30:00",
    "next": "2026-12-16T02:30:00"
   },
@@ -206,8 +206,8 @@
    "purpose": "常駐 http://127.0.0.1:8787。收各排程回報的「這輪實際產出」，抓 跑了但沒做事 的空轉（一般心跳監控看不到）。目前監看 極值盯盤器/BTC抄底盯盤器/選礦機/蟻后體重 四支。",
    "cadence": "常駐(登入時由看門狗拉起)",
    "state": "ok",
-   "detail": "剛剛寫入",
-   "last": "2026-12-09T15:50:55.206723+00:00",
+   "detail": "0 分鐘前",
+   "last": "2026-12-09T15:51:20.096512+00:00",
    "next": null
   },
   {
@@ -230,7 +230,7 @@
    "purpose": "把 Claude 記憶目錄編成五張表(裁決錄/墳場/事故簿/策略手冊/專案紀錄), 本機 decision_kb.json 給螞蟻查, Notion 給 Jesse 讀; 由蟻丘 08:10 順帶跑",
    "cadence": "每日 08:10(隨 queen_weight)",
    "state": "ok",
-   "detail": "15.6 小時前",
+   "detail": "15.7 小時前",
    "last": "2026-12-09T00:12:32.063611+00:00",
    "next": null
   },
@@ -254,7 +254,7 @@
    "purpose": "每日快照去敏(踢掉 .env 與含密鑰的檔)後上傳 KiyotaJesse/apex-vault-snapshots 私有 repo, 回讀 size/sha 比對; 30 天+週日永久。筆電壞掉時靠它 + bootstrap.py 重生",
    "cadence": "每日 08:10(隨時光機 snapshot 尾端)",
    "state": "ok",
-   "detail": "15.6 小時前",
+   "detail": "15.7 小時前",
    "last": "2026-12-09T00:12:07.359334+00:00",
    "next": null
   },
@@ -290,8 +290,8 @@
    "purpose": "每隻蟻 30 天達成率 vs 名冊 slo_pct(預設 95); 超支才 TG; 隨監督台每小時點名累積",
    "cadence": "每小時(隨 supervisor)",
    "state": "ok",
-   "detail": "45 分鐘前",
-   "last": "2026-12-09T15:05:33.388847+00:00",
+   "detail": "1 分鐘前",
+   "last": "2026-12-09T15:51:06.325872+00:00",
    "next": null
   },
   {
@@ -326,7 +326,7 @@
    "purpose": "蟻群留言板(Jesse 2026-09-10): 每小時把近12小時巢內留痕(events.jsonl裁決/警報+今日進化)推成 apex_colony666_board.json, 蟻穴頁用小螞蟻足跡把每則畫成字, 每則12小時後自動散掉; 內容沒變不推",
    "cadence": "每小時 :20",
    "state": "ok",
-   "detail": "31 分鐘前",
+   "detail": "32 分鐘前",
    "last": "2026-12-09T15:20:01",
    "next": "2026-12-09T16:20:00"
   },
@@ -386,7 +386,7 @@
    "purpose": "對齊五份會漂移的名單: (1).claude/agents/*.md 有沒有進監督台名冊 (2)使用者層與專案層同名 agent 內容是否一致(使用者層會覆蓋專案層) (3)registry 非退役 id 有沒有蟻丘 ALIAS 名牌 (4)VBS 裡 apex_ping.py <key> 是否同時存在 JOBS 與 deadloop.db checks(缺一即靜默失聯) (5)registry schtask 的 args.task 是否真的在 Windows 工作排程器且 Ready/Running",
    "cadence": "每日 08:10(隨 queen_weight)",
    "state": "ok",
-   "detail": "剛剛寫入",
+   "detail": "1 分鐘前",
    "last": "2026-12-09T15:50:42.889457+00:00",
    "next": null
   },
@@ -542,7 +542,7 @@
    "purpose": "盤點所有金鑰的用途/存放/輪換到期(只記鍵名不記值), 到期前 7 天建甲級待決(policy manual), 逾期 crit 同 key 30 天一次; 另做 scan_secrets 四基地/ACL/gitignore/未使用鍵 四項靜態檢查",
    "cadence": "每日 08:30",
    "state": "ok",
-   "detail": "15.3 小時前",
+   "detail": "15.4 小時前",
    "last": "2026-12-09T00:30:01",
    "next": "2026-12-10T00:30:00"
   },
@@ -585,7 +585,7 @@
    "purpose": "每小時把 kline_store/1h 全宇宙(加密+非加密, 自動發現新 symbol)對照現役五支/AUTO/候選/最強策略的進場條件, 算每個(標的,規格)成形度=滿足條件數/可評條件數, 未滿足條件附正規化缺口與 6 根趨勢; forming=>=60%且全在接近, fired=100%; 只看得到不下單不建行動項, 非fired->fired 留痕一次; 產 formation_radar_board.json 給蟻丘",
    "cadence": "每小時 :35",
    "state": "ok",
-   "detail": "16 分鐘前",
+   "detail": "17 分鐘前",
    "last": "2026-12-09T15:35:01",
    "next": "2026-12-09T16:35:00"
   },
@@ -597,7 +597,7 @@
    "purpose": "BingX 589 檔非加密合約(美股496/外匯42/商品33/指數18)1h K 線每小時增量進 kline_store; 休市(contracts status=25)直接跳過記 paused 不問 klines(避免 109429 連坐整個 IP); 連續 72h 零新棒且非週末才 warn; 每週日刷新 nc_universe.json; 4h/1d 靠重採樣",
    "cadence": "每小時 :25",
    "state": "ok",
-   "detail": "26 分鐘前",
+   "detail": "27 分鐘前",
    "last": "2026-12-09T15:25:01",
    "next": "2026-12-09T16:25:00"
   },
@@ -609,7 +609,7 @@
    "purpose": "所有蟻的看法寫成可證偽預言進同一本帳; 每小時收預言->結算到期->重算榜",
    "cadence": "每小時 :40",
    "state": "ok",
-   "detail": "11 分鐘前",
+   "detail": "12 分鐘前",
    "last": "2026-12-09T15:40:01",
    "next": "2026-12-09T16:40:00"
   },
@@ -621,7 +621,7 @@
    "purpose": "第五卷「稽核」: 獨立重算預言帳的結算(抽樣一致率)、查物理不可能的結算、對榜面計數、驗隨機基準樣本數; 一致率低於門檻或出現物理違反 -> emit crit + 鏈記 rc=2(只報不改帳)",
    "cadence": "每週日 08:10(隨 queen_weight)",
    "state": "ok",
-   "detail": "3.6 天前",
+   "detail": "3.7 天前",
    "last": "2026-12-06T00:15:25.177420+00:00",
    "next": null
   },
@@ -633,7 +633,7 @@
    "purpose": "第七卷「成本真相」: 替名冊每一項算每月 CPU/API/LLM 成本, 除以價值收據得 ROI, 列最貴 10 與 ROI 最低 10(只算帳不提案, 不自動退役任何蟻)",
    "cadence": "每週日 08:10(隨 queen_weight)",
    "state": "ok",
-   "detail": "3.6 天前",
+   "detail": "3.7 天前",
    "last": "2026-12-06T00:15:30.850627+00:00",
    "next": null
   },
@@ -645,7 +645,7 @@
    "purpose": "每日算 M1(第一支樣本外為正)/M2(月R連三月正)/M3(策略權益x10)三個里程碑的可量化進度與預估達標日, 附失敗風險儀(手動倉裸倉/24h權益跌幅/熔斷)與每個里程碑的本週最短路徑; 寫 goal_state.json + goal_board.json, 並把預估日登記進預言帳讓判官到期對答案; 只讀不動錢",
    "cadence": "每日 08:00",
    "state": "ok",
-   "detail": "15.8 小時前",
+   "detail": "15.9 小時前",
    "last": "2026-12-09T00:00:01",
    "next": "2026-12-10T00:00:00"
   },
@@ -657,7 +657,7 @@
    "purpose": "每小時直掃(--scan)全宇宙: 對 candidate_registry 存活規格(含 nc_scan 落地的非加密組合)＋最強策略, 用 prospector_combo 同一批特徵與同一個進場語意, 在 kline_store 所有有資料且新鮮的標的上評「上一根已收盤棒是否 fired」, fired 就開影子單, 用回測同一個結算函式(prospector_combo.sim_*)跑真實後續棒結算成 R; 新規格另從登記日(candidate_registry.discovered)起回填「登記後才發生」的訊號(origin=post_registration_backfill, 計入 n, 與 live 分開列)。累積前瞻樣本 -> n>=30 且 EV>0 且勝隨機 p95 就建晉升待決, n>=20 且 EV<-0.3 就發「候選前瞻翻負」警報; 只記帳不下單。舊式 --backfill 單標 backfill=True, 是樣本內, 永遠不計入前瞻成績。",
    "cadence": "每小時 :40",
    "state": "ok",
-   "detail": "11 分鐘前",
+   "detail": "12 分鐘前",
    "last": "2026-12-09T15:40:01",
    "next": "2026-12-09T16:40:00"
   },
@@ -669,7 +669,7 @@
    "purpose": "每 15 分鐘從 news_sources.json 白名單(33 個可用來源, 含 Fed/BLS/BEA/SEC EDGAR/Nasdaq halts/EIA/CFTC/BoJ/BoE/Binance 公告等 tier1 官方一手)抓 RSS/Atom/官方 JSON, 正規化成事件並標實體/主題/重要度, 去重後進 news_events.jsonl; 產 news_latest.json 與 news_board.json 餵風蟻與信心度引擎(只削減不加碼); 只蒐不交易 [SP4 2026-09-28: 幣安 CMS 兩來源另有雲端腿(cloud_leg), 本機仍是其餘 37 來源唯一載具]",
    "cadence": "每 15 分鐘 :03/:18/:33/:48",
    "state": "ok",
-   "detail": "3 分鐘前",
+   "detail": "4 分鐘前",
    "last": "2026-12-09T15:48:01",
    "next": "2026-12-09T16:03:00",
    "light": "yellow",
@@ -692,7 +692,7 @@
    "purpose": "把已知時間的排程事件(FOMC/CPI/非農/EIA庫存/美股財報/選擇權到期/央行/公債拍賣/交易所維護)從官方來源正規化成同一本行事曆(UTC存+台北顯示), 算此刻的黑窗建議(事件前後N小時)並掛到成形雷達列上; 另回填歷史事件供WO-51量測黑窗有沒有用。只建議不接D端、不下單",
    "cadence": "每日 06:00 + 每 4h 增量",
    "state": "ok",
-   "detail": "17.8 小時前",
+   "detail": "17.9 小時前",
    "last": "2026-12-08T22:00:01",
    "next": "2026-12-09T22:00:00"
   },
@@ -728,7 +728,7 @@
    "purpose": "受控宇宙(<=80 檔: 主池+news_impact 代表標的+影子近 30 天美股+elite)的 15m K 線增量進 kline_store/15m, 給消息衝擊量測(發布後 5~15 分鐘)與影子細粒度結算用; 休市記 paused 不當失敗; 每輪抽 3 檔驗 4 根 15m 聚合 == 原生 1h(對不上就叫, 細粒度重放會說謊)",
    "cadence": "每 15 分 :07/:22/:37/:52",
    "state": "ok",
-   "detail": "14 分鐘前",
+   "detail": "15 分鐘前",
    "last": "2026-12-09T15:37:01",
    "next": "2026-12-09T15:52:00"
   },
@@ -788,7 +788,7 @@
    "purpose": "WO-67 + WO-122 D078/D082。兩條腿, 統計互不污染: bingx_leg 量**可交易率**(讀 news_events 的 source_id=binance_delist, 依 delist_shadow_rules.json 分 token_delist/pair_removal/futures_delist, 只有 token_delist 開單; 代幣解析 import research/h17_delist/build_events.toks; 查 BingX 當下有無 {SYM}-USDT 永續, 有就開影子空單沒有就記 untradable -- 現況 7/7 無標的, venue_locked)。binance_leg 量**EV 本身**(同一份 settle 換結算源: Binance fapi 1h/15m + fundingRate, 成本 20bps 與 391bps 並列; 凍結規格 spec_hash 每跑比對, 改到就前瞻 n 歸零; t 用 research/cluster_stats.crse 簇=公告時戳; 合併樣本 = 歷史 24 簇(research/h17_delist/h17_hist_seed.json, h17b_net 凍結, parity +0.4342/1.87) + 前瞻新簇; t_merged 與 t_fwd_only 都記, 後者才是乾淨樣本外; **判定只做一次** -- 簇數首達 27.5 時判, 外推 2026-12-06, 硬停 2027-03-31 判 INSUFFICIENT; 三個分母 n_events_seen/n_settled/n_data_gap 各自落檔(另有 n_no_contract: 幣安沒這檔合約是可交易性事實不是資料洞))。binance_leg **永不下單、不得出 D 端工單**, 只能提開戶+撥款的甲級待決由 Jesse 本人拍板。回填(origin=backfill)不計入前瞻 n。只記帳, 不碰 D 端。 [SP4 2026-09-28: 公告擷取+當下可交易性另有雲端腿(cloud_leg), 結算仍只在本機]",
    "cadence": "每 15 分鐘(:10/:25/:40/:55)",
    "state": "ok",
-   "detail": "11 分鐘前",
+   "detail": "12 分鐘前",
    "last": "2026-12-09T15:40:01",
    "next": "2026-12-09T15:55:00"
   },
@@ -800,7 +800,7 @@
    "purpose": "research/data 幣安五年K線每日增量(--since auto 覆蓋成形棒) + 缺口/極值/跨源parity/新鮮度四項品質檢查; 有警告才留痕, 沒事靜默",
    "cadence": "每日 05:30",
    "state": "ok",
-   "detail": "18.3 小時前",
+   "detail": "18.4 小時前",
    "last": "2026-12-08T21:30:01",
    "next": "2026-12-09T21:30:00"
   },
@@ -848,7 +848,7 @@
    "purpose": "WO-100: kline_store.update_list() 全池(main 22+promote_candidates 13) 1h 增量; 不是 Ant 無打卡, 新鮮度由 data_guard.pool_kline_fresh(>72h 警告)看守",
    "cadence": "每小時 :50",
    "state": "ok",
-   "detail": "1 分鐘前",
+   "detail": "2 分鐘前",
    "last": "2026-12-09T15:50:01",
    "next": "2026-12-09T16:50:00"
   },
@@ -872,7 +872,7 @@
    "purpose": "每 15 分鐘抓川普本人在 Truth Social / 白宮官網 / 媒體轉述的發言, 規則式標出提到的股票/幣/主題與語氣; 有方向的提及寫成 24h 可證偽預言進預言帳, 並餵信心度引擎第 7 道川普通道(拿到牌照才加分); 不產生進場訊號、不碰 D 端",
    "cadence": "每 15 分鐘 :09/:24/:39/:54",
    "state": "ok",
-   "detail": "12 分鐘前",
+   "detail": "13 分鐘前",
    "last": "2026-12-09T15:39:01",
    "next": "2026-12-09T15:54:00"
   },
@@ -896,7 +896,7 @@
    "purpose": "BingX 自家逐筆成交聚合成 1m 桶(buy/sell/n/vwap) -- 端點無歷史, 今天不蒐就永遠沒有; 唯一能在自家場地重驗量能特徵的原料",
    "cadence": "每5分 :00",
    "state": "ok",
-   "detail": "1 分鐘前",
+   "detail": "2 分鐘前",
    "last": "2026-12-09T15:50:01",
    "next": "2026-12-09T15:55:00"
   },
@@ -944,7 +944,7 @@
    "purpose": "機械 GM 本機影子(R4-B): 讀各部門資料源算 KPI/紅綠燈, 產指令草稿(gm_directives.jsonl 只追加)與董事會一頁 gm_board.html; 只讀不執行; 手動倉只量測(D150, 2026-10-05 拿掉手動倉類指令)。包裝 gm_core_job.py(singleton/成功才 ping)",
    "cadence": "每小時 :32",
    "state": "ok",
-   "detail": "19 分鐘前",
+   "detail": "20 分鐘前",
    "last": "2026-12-09T15:32:01",
    "next": "2026-12-09T16:32:00"
   },
@@ -980,7 +980,7 @@
    "purpose": "SPEED-2 事件優勢前瞻帳: OKX 現貨下架(OKX_S)/Binance 監控標籤(MON) 做空, 公告首見即記, 到期用 Binance 公開 K 線結算 R; 判定只做一次; 只記帳不下單、不碰 D 端。BingX 三族 2026-10-09 E6b 已併入(Zendesk 兩欄源, 四腿 BXS_15m/BXP_15m/BXF_15m/BXF_short_15m, PREREG_E6b_forward sha a021cb96f1c9d2c3)",
    "cadence": "每 15 分鐘(:05/:20/:35/:50)",
    "state": "ok",
-   "detail": "1 分鐘前",
+   "detail": "2 分鐘前",
    "last": "2026-12-09T15:50:01",
    "next": "2026-12-09T16:05:00"
   },
@@ -1004,7 +1004,7 @@
    "purpose": "夜班主對話斷線(視窗關/額度耗盡)且心跳逾 40 分時, 以 claude -p 無人值守接手續跑; 非夜班時段只判斷不開 session(靜默)",
    "cadence": "每 20 分鐘 :13/:33/:53",
    "state": "ok",
-   "detail": "18 分鐘前",
+   "detail": "19 分鐘前",
    "last": "2026-12-09T15:33:01",
    "next": "2026-12-09T15:53:00"
   },
@@ -1040,7 +1040,7 @@
    "purpose": "KB2: 每週重寫 kb_synth.json 各主題現況綜述(每句附來源頁), 跑 kb_wiki build 驗 0 失效來源(桌面排程 apex-kb-synth-weekly)",
    "cadence": "每週三 04:30(桌面 cron 30 4 * * 3)",
    "state": "ok",
-   "detail": "19.2 小時前開跑; 上次開跑前 1 天起沒有做完回合的一輪",
+   "detail": "19.3 小時前開跑; 上次開跑前 1 天起沒有做完回合的一輪",
    "last": "2026-12-08T20:36:07.033Z",
    "next": null
   },
@@ -1064,7 +1064,7 @@
    "purpose": "PreToolUse 擋推送 master/強推、毀滅性 git、刪除或整檔覆寫主檔、讀 .env 金鑰。活著 = 已安裝+已啟用+安裝版與原始碼一致",
    "cadence": "常駐(每個 Claude Code session 載入, 每次工具呼叫前判)",
    "state": "ok",
-   "detail": "已安裝 v0.1.1 且啟用, 與原始碼一致; 最後一次寫 log 2 分鐘前",
+   "detail": "已安裝 v0.1.1 且啟用, 與原始碼一致; 最後一次寫 log 3 分鐘前",
    "last": "2026-10-12T15:54:07.481Z",
    "next": null
   },
@@ -1076,7 +1076,7 @@
    "purpose": "做到一半被中斷的事: 開對話時自動掃 Claude Code 對話紀錄 + phase_tracker/actions 逾期項, 產 halfway_ledger.json(mod 半途分頁讀它)",
    "cadence": "每次開對話(SessionStart hook)＋每日 08:10(隨 queen_weight 的 outer_brain_tick)",
    "state": "ok",
-   "detail": "5 分鐘前",
+   "detail": "6 分鐘前",
    "last": "2026-12-09T15:46:11.681955+00:00",
    "next": null
   },
@@ -1088,7 +1088,7 @@
    "purpose": "Jesse 的想法一句話記下, 待採滿 7 天沒人改就自動採建議(開對話時 idea.py expire 執行); 資料 ideas.json",
    "cadence": "每次開對話(SessionStart hook)＋每日 08:10(隨 queen_weight 的 outer_brain_tick)",
    "state": "ok",
-   "detail": "13 分鐘前",
+   "detail": "14 分鐘前",
    "last": "2026-12-09T15:37:50.820314+00:00",
    "next": null
   },
@@ -1100,7 +1100,7 @@
    "purpose": "被分類器擋下的 settings/hooks 改動先登記, 開對話時 proposed.py check 比 sha 自動標已套用; 資料 proposed_changes.json",
    "cadence": "開對話時(SessionStart hook 跑 proposed.py check), 無排程",
    "state": "ok",
-   "detail": "5 分鐘前",
+   "detail": "6 分鐘前",
    "last": "2026-12-09T15:46:11.860178+00:00",
    "next": null
   },
@@ -1124,7 +1124,7 @@
    "purpose": "訂單流 v0 影子: OBI5 極端+成交帶 z 判多空, 記帳到期用 1m K 打分, 不下單; 12 月注資前累積兩口徑淨值",
    "cadence": "每 15 分",
    "state": "ok",
-   "detail": "1 分鐘前",
+   "detail": "2 分鐘前",
    "last": "2026-12-09T15:50:01",
    "next": "2026-12-09T16:05:00"
   },
@@ -1149,7 +1149,7 @@
    "cadence": "常駐; 排程每 5 分鐘確認活著",
    "state": "ok",
    "detail": "剛剛寫入",
-   "last": "2026-12-09T15:50:41.466288+00:00",
+   "last": "2026-12-09T15:51:41.732739+00:00",
    "next": null
   },
   {
@@ -1160,7 +1160,7 @@
    "purpose": "Claude 派子代理沒指定模型時問 TypeSafe Jev 選 haiku/sonnet/opus, 信心夠才換; 有指定模型或主對話一律不碰; 沒 JEV_API_KEY/逾時/出錯照原樣放行",
    "cadence": "常駐(每個 Claude Code session 載入, 每次派子代理前判)",
    "state": "ok",
-   "detail": "已安裝 v0.1.0 且啟用, 與原始碼一致; 最後一次寫 log 8 分鐘前",
+   "detail": "已安裝 v0.1.0 且啟用, 與原始碼一致; 最後一次寫 log 9 分鐘前",
    "last": "2026-10-13T08:13:48.035Z",
    "next": null
   },
@@ -1172,7 +1172,7 @@
    "purpose": "每5分掃主池5m/1h: 不爆倉距離/轉折訊號/黑窗新聞預關; 只寫影子帳不下單(Jesse 11-16 需求)",
    "cadence": "每 5 分鐘",
    "state": "ok",
-   "detail": "1 分鐘前",
+   "detail": "2 分鐘前",
    "last": "2026-12-09T15:50:01",
    "next": "2026-12-09T15:55:00",
    "light": "yellow",
@@ -1201,31 +1201,8 @@
   }
  ],
  "unregistered": [
-  "雲端排程未列管: LTM蒸餾",
-  "雲端排程未列管: 晨報",
-  "雲端排程未列管: LAPD巡邏",
-  "雲端排程未列管: L2階梯風險",
-  "雲端排程未列管: L1冠軍挑戰者",
-  "雲端排程未列管: 本機查勤",
-  "雲端排程未列管: 績效週報",
-  "雲端排程未列管: 週日覆盤",
-  "雲端排程未列管: OBI提醒",
-  "雲端排程未列管: E稽核",
-  "雲端排程未列管: API用量哨兵",
-  "雲端排程未列管: 月報",
-  "雲端排程未列管: 帳對帳",
-  "雲端排程未列管: 秤曝險",
-  "雲端排程未列管: 危分級",
-  "雲端排程未列管: 雲端監督台",
-  "雲端排程未列管: GM削減乾跑",
-  "雲端排程未列管: 讀回讀雲端",
-  "雲端排程未列管: 場地風險雲端",
-  "雲端排程未列管: 風險預算雲端",
-  "雲端排程未列管: 策略回撤雲端",
-  "雲端排程未列管: 復機協定雲端",
-  "雲端排程未列管: 情境壓測雲端",
-  "長駐行程未列管: paotui.py 已跑 4189 分鐘",
-  "長駐行程未列管: gen3.py 已跑 21 分鐘",
+  "長駐行程未列管: paotui.py 已跑 4190 分鐘",
+  "長駐行程未列管: gen3.py 已跑 22 分鐘",
   "GitHub Actions 未列管: apex-commander/ci.yml",
   "GitHub Actions 未列管: apex-commander/preflight.yml",
   "GitHub Actions 未列管: apex-commander/witness.yml",
@@ -1251,7 +1228,7 @@
   {
    "id": "task_pattern_fleet",
    "name": "型態艦隊(手繪四條件前進追蹤)",
-   "age_h": 13.3,
+   "age_h": 13.4,
    "summary": "見結果檔"
   }
  ],
