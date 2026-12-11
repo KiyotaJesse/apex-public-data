@@ -1,6 +1,6 @@
 {
- "ts": "2026-12-11T15:38:44",
- "data_ts": "2026-12-11T15:38:32",
+ "ts": "2026-12-11T15:39:26",
+ "data_ts": "2026-12-11T15:39:17",
  "data_age_h": 0.0,
  "stale": false,
  "verdict": {
@@ -178,7 +178,7 @@
    "q": "非加密 商品 市場組合 cS_brk_low25<0+ema_rel<0+vol_r>=1.5|TP3R 過五關+隨機基準(EV+0.40 ",
    "rec": "A"
   },
-  "line": "近 24 小時: 自動裁決 0 件、自動修復/回滾 0 件。下一個自動到期 D351(2026-12-12), 沒人異議就採建議 A。成形雷達: 成形中 0 檔／已成形 0 檔(全條件 0)(跨 0 市場; 宇宙 0 檔, 休市排除 934)。預言帳：1532 則前瞻在等結算、持牌 16／預言者 567。影子: 追蹤中 6794 單／已結 4358 單(live 4358＋登記日回填 0)／215 個規格在追；最接近晉升的 cS_brk_low25<0+ema_rel<0+vol(crypto) 已達 n=70 EV=+1.634R，但還沒贏隨機 p95。現役前瞻(役, 2026-09-01 起): B1 n=15 EV-0.461、TL n=20 EV-0.111、MRS n=108 EV+0.059、SC1 n=146 EV-0.262、SC3 n=569 EV-0.241；最差 B1(-0.461R)、最好 MRS(+0.059R)；合計 858 筆 EV-0.208R(樣本只有兩週、同一 regime, 不能當三年樣本外的反證)。下架影子(汰): 前瞻 n=3、淨EV+1.696R、可交易率 30%(3/10)。",
+  "line": "近 24 小時: 自動裁決 0 件、自動修復/回滾 0 件。下一個自動到期 D351(2026-12-12), 沒人異議就採建議 A。成形雷達: 成形中 0 檔／已成形 0 檔(全條件 0)(跨 0 市場; 宇宙 0 檔, 休市排除 934)。預言帳：1532 則前瞻在等結算、持牌 16／預言者 567。今日事件：0 件(無)／黑窗中：否。影子: 追蹤中 6794 單／已結 4358 單(live 4358＋登記日回填 0)／215 個規格在追；最接近晉升的 cS_brk_low25<0+ema_rel<0+vol(crypto) 已達 n=70 EV=+1.634R，但還沒贏隨機 p95。現役前瞻(役, 2026-09-01 起): B1 n=15 EV-0.461、TL n=20 EV-0.111、MRS n=108 EV+0.059、SC1 n=146 EV-0.262、SC3 n=569 EV-0.241；最差 B1(-0.461R)、最好 MRS(+0.059R)；合計 858 筆 EV-0.208R(樣本只有兩週、同一 regime, 不能當三年樣本外的反證)。下架影子(汰): 前瞻 n=3、淨EV+1.696R、可交易率 30%(3/10)。",
   "radar": {
    "forming": 0,
    "fired": 0,
@@ -187,7 +187,7 @@
    "universe_fresh": 0,
    "stale_excluded": 934,
    "ts_utc": "2026-12-11T07:36",
-   "age_h": 0.0
+   "age_h": 0.1
   },
   "forecast": {
    "pending": 1532,
@@ -256,7 +256,18 @@
    "ts_utc": "2026-12-10T15:40"
   },
   "news": null,
-  "calendar": null,
+  "calendar": {
+   "n_today": 0,
+   "n_tomorrow": 0,
+   "n_next7d": 2,
+   "n_week_high": 0,
+   "in_blackout": false,
+   "blackout_event": null,
+   "blackout_markets": [],
+   "head": null,
+   "age_h": 0.0,
+   "ts": "2026-12-11T07:38:53"
+  },
   "live_shadow": {
    "window": {
     "from": "2026-09-01",
@@ -342,9 +353,9 @@
   }
  },
  "north_star": {
-  "ts": "2026-12-10T08:00:03",
-  "age_h": 31.6,
-  "stale": true,
+  "ts": "2026-12-11T15:38:55",
+  "age_h": 0.0,
+  "stale": false,
   "risk_light": "green",
   "risk_why": "三項都在門檻內",
   "risk_items": [
@@ -373,12 +384,12 @@
     "id": "M1",
     "name": "第一支樣本外為正的策略",
     "pct": 60.0,
-    "note": "最佳規格 111/30 筆; 壓測七項 未過; 待決成立 否",
+    "note": "最佳規格 41/30 筆; 壓測七項 未過; 待決成立 否",
     "status": "unknown",
     "est": "未知",
     "jesse": "2026-11-30",
     "delta": "無預估日",
-    "path": "M1 最短路徑: 最接近晉升的是 cS_brk_low25<0+ema_rel<0+vol(crypto) -- 還差 0 筆(目前 111 筆 EV +1.331, 預估 未知)。"
+    "path": "M1 最短路徑: 最接近晉升的是 cS_vwap_dev>=1.5+vol_r>=1.5+(stock) -- 還差 0 筆(目前 41 筆 EV +1.127, 預估 未知)。"
    },
    {
     "id": "M2",
@@ -397,9 +408,9 @@
     "pct": 0,
     "note": "權益達目標 0%(起算 2026-09-16)",
     "status": "late",
-    "est": "2038-11-27",
+    "est": "2038-11-28",
     "jesse": "2029-05-31",
-    "delta": "延後 3467 天",
+    "delta": "延後 3468 天",
     "path": "M3 最短路徑: 以目前斜率永不達標(近 90 天 -14.24R, 月報酬 -9.6%) —— M3 是 M2 的結果, 這個月唯一能做的是把 M1 往前推。"
    }
   ]
@@ -412,9 +423,9 @@
   "attendance": "supervision_state.json @ 2026-12-10T16:05",
   "events": "events.jsonl",
   "month_r": "tama-trading/tama_memory.json 實彈帳本(B1 + TL/SC/MRS/AUTO)",
-  "calendar": "calendar_board.json @ 無",
+  "calendar": "calendar_board.json @ 2026-12-11T07:38:53",
   "news": "news_board.json @ 無",
-  "north_star": "goal_state.json @ 2026-12-10T08:00:03",
+  "north_star": "goal_state.json @ 2026-12-11T15:38:55",
   "rules": "brief_rules.json v1.0"
  },
  "rules_version": "1.0"
