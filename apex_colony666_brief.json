@@ -1,6 +1,6 @@
 {
- "ts": "2026-12-12T12:20:12",
- "data_ts": "2026-12-12T12:20:04",
+ "ts": "2026-12-12T12:23:30",
+ "data_ts": "2026-12-12T12:23:20",
  "data_age_h": 0.0,
  "stale": false,
  "verdict": {
@@ -379,8 +379,8 @@
   }
  },
  "north_star": {
-  "ts": "2026-12-11T15:38:55",
-  "age_h": 20.7,
+  "ts": "2026-12-12T12:23:24",
+  "age_h": 0.0,
   "stale": false,
   "risk_light": "green",
   "risk_why": "三項都在門檻內",
@@ -410,12 +410,12 @@
     "id": "M1",
     "name": "第一支樣本外為正的策略",
     "pct": 60.0,
-    "note": "最佳規格 41/30 筆; 壓測七項 未過; 待決成立 否",
+    "note": "最佳規格 169/30 筆; 壓測七項 未過; 待決成立 否",
     "status": "unknown",
     "est": "未知",
     "jesse": "2026-11-30",
     "delta": "無預估日",
-    "path": "M1 最短路徑: 最接近晉升的是 cS_vwap_dev>=1.5+vol_r>=1.5+(stock) -- 還差 0 筆(目前 41 筆 EV +1.127, 預估 未知)。"
+    "path": "M1 最短路徑: 最接近晉升的是 cS_vwap_dev>=1.5+ema_rel<0+i(stock) -- 還差 0 筆(目前 169 筆 EV +0.972, 預估 未知)。"
    },
    {
     "id": "M2",
@@ -434,9 +434,9 @@
     "pct": 0,
     "note": "權益達目標 0%(起算 2026-09-16)",
     "status": "late",
-    "est": "2038-11-28",
+    "est": "2038-11-29",
     "jesse": "2029-05-31",
-    "delta": "延後 3468 天",
+    "delta": "延後 3469 天",
     "path": "M3 最短路徑: 以目前斜率永不達標(近 90 天 -14.24R, 月報酬 -9.6%) —— M3 是 M2 的結果, 這個月唯一能做的是把 M1 往前推。"
    }
   ]
@@ -451,7 +451,7 @@
   "month_r": "tama-trading/tama_memory.json 實彈帳本(B1 + TL/SC/MRS/AUTO)",
   "calendar": "calendar_board.json @ 無",
   "news": "news_board.json @ 2026-12-12T04:18:01",
-  "north_star": "goal_state.json @ 2026-12-11T15:38:55",
+  "north_star": "goal_state.json @ 2026-12-12T12:23:24",
   "rules": "brief_rules.json v1.0"
  },
  "rules_version": "1.0"
