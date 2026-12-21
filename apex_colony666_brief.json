@@ -1,6 +1,6 @@
 {
- "ts": "2026-12-22T03:20:05",
- "data_ts": "2026-12-22T03:20:01",
+ "ts": "2026-12-22T04:20:07",
+ "data_ts": "2026-12-22T04:20:01",
  "data_age_h": 0.0,
  "stale": false,
  "verdict": {
@@ -11,7 +11,7 @@
    "你有 10 件行動項目逾期",
    "巢健康度 0 低於 70",
    "你有事項今天到期",
-   "病蟻 2 隻(排程紅燈)",
+   "病蟻 3 隻(排程紅燈)",
    "巢健康度 0 低於 85",
    "你有事項 0 天內到期",
    "SLO 超支 9 項",
@@ -27,7 +27,7 @@
    "v": "0",
    "unit": "/100",
    "tone": "red",
-   "sub": "扣分: 病蟻 2 隻 -30、缺糧 礦機口糧 -5"
+   "sub": "扣分: 病蟻 3 隻 -45、缺糧 礦機口糧 -5"
   },
   {
    "k": "本月策略 R",
@@ -38,10 +38,10 @@
   },
   {
    "k": "蟻口出勤",
-   "v": "137/139",
-   "unit": "(99%)",
-   "tone": "amber",
-   "sub": "紅燈 2 隻: 分期工程每日開工(桌面排、APEX 防呆 mod("
+   "v": "136/139",
+   "unit": "(98%)",
+   "tone": "red",
+   "sub": "紅燈 3 隻: 分期工程每日開工(桌面排、APEX 防呆 mod(、OB-V2 L20 盤口"
   }
  ],
  "jesse": [
@@ -148,11 +148,11 @@
    "q": "非加密 商品 市場組合 cS_trap_hi>=0.1+coil>=0.6|TP3R 過五關+隨機基準(EV+0.32 n=229 p_fa",
    "rec": "A"
   },
-  "line": "近 24 小時: 自動裁決 0 件、自動修復/回滾 0 件。下一個自動到期 D371(2026-12-26), 沒人異議就採建議 A。成形雷達: 成形中 1651 檔／已成形 669 檔(全條件 669)(跨 5 市場; 宇宙 671 檔, 休市排除 150)。預言帳：1867 則前瞻在等結算、持牌 15／預言者 614。消息：近 24h 1293 則／高重要 15 則／最新一則「KuCoin Futures Will Delist Multiple Perp」｜實證：23 類消息裡 1 類會動價格、4 類不會、18 類樣本不足(事件 n=430)；黑窗 差異落在噪音裡, 黑窗沒有證據｜川普：近 24h 29 則發言、提到 GOLD×3／EWT×2／GEOPOL×2、淨多空 +0.9。今日事件：0 件(無)／黑窗中：否。影子: 追蹤中 5870 單／已結 4093 單(live 3962＋登記日回填 131)／172 個規格在追；最接近晉升的 cL_impact>=1+vol_r>=1.5|TP6R(stock) 已達 n=31 EV=+0.780R，但還沒贏隨機 p95。現役前瞻(役, 2026-09-01 起): B1 n=15 EV-0.461、TL n=20 EV-0.111、MRS n=108 EV+0.059、SC1 n=146 EV-0.262、SC3 n=569 EV-0.241；最差 B1(-0.461R)、最好 MRS(+0.059R)；合計 858 筆 EV-0.208R(樣本只有兩週、同一 regime, 不能當三年樣本外的反證)。下架影子(汰): 前瞻 n=3、淨EV+1.696R、可交易率 23%(3/13)。",
+  "line": "近 24 小時: 自動裁決 0 件、自動修復/回滾 0 件。下一個自動到期 D371(2026-12-26), 沒人異議就採建議 A。成形雷達: 成形中 1579 檔／已成形 565 檔(全條件 565)(跨 5 市場; 宇宙 670 檔, 休市排除 151)。預言帳：1872 則前瞻在等結算、持牌 16／預言者 614。消息：近 24h 1294 則／高重要 15 則／最新一則「KuCoin Futures Will Delist Multiple Perp」｜實證：23 類消息裡 1 類會動價格、4 類不會、18 類樣本不足(事件 n=430)；黑窗 差異落在噪音裡, 黑窗沒有證據｜川普：近 24h 28 則發言、提到 GOLD×3／EWT×2／GEOPOL×2、淨多空 +0.9。今日事件：0 件(無)／黑窗中：否。影子: 追蹤中 5814 單／已結 4100 單(live 3974＋登記日回填 126)／174 個規格在追；最接近晉升的 cL_impact>=1+vol_r>=1.5|TP6R(stock) 已達 n=31 EV=+0.780R，但還沒贏隨機 p95。現役前瞻(役, 2026-09-01 起): B1 n=15 EV-0.461、TL n=20 EV-0.111、MRS n=108 EV+0.059、SC1 n=146 EV-0.262、SC3 n=569 EV-0.241；最差 B1(-0.461R)、最好 MRS(+0.059R)；合計 858 筆 EV-0.208R(樣本只有兩週、同一 regime, 不能當三年樣本外的反證)。下架影子(汰): 前瞻 n=3、淨EV+1.696R、可交易率 23%(3/13)。",
   "radar": {
-   "forming": 1651,
-   "fired": 669,
-   "fired_full": 669,
+   "forming": 1579,
+   "fired": 565,
+   "fired_full": 565,
    "markets": [
     "commodity",
     "crypto",
@@ -160,26 +160,26 @@
     "index",
     "stock"
    ],
-   "universe_fresh": 671,
-   "stale_excluded": 150,
-   "ts_utc": "2026-12-21T18:35",
+   "universe_fresh": 670,
+   "stale_excluded": 151,
+   "ts_utc": "2026-12-21T19:35",
    "age_h": 0.8
   },
   "forecast": {
-   "pending": 1867,
-   "licensed": 15,
+   "pending": 1872,
+   "licensed": 16,
    "forecasters": 614,
-   "n_forecasts": 128297,
-   "n_resolved": 126430,
-   "asOf": "2026-12-21T18:40:35"
+   "n_forecasts": 128358,
+   "n_resolved": 126486,
+   "asOf": "2026-12-21T19:40:34"
   },
   "shadow": {
-   "n_open": 5870,
-   "n_closed": 4093,
-   "n_live": 3962,
-   "n_post_reg": 131,
+   "n_open": 5814,
+   "n_closed": 4100,
+   "n_live": 3974,
+   "n_post_reg": 126,
    "n_backfill": 0,
-   "n_specs": 172,
+   "n_specs": 174,
    "best": {
     "spec": "cL_impact>=1+vol_r>=1.5|TP6R",
     "market": "stock",
@@ -204,11 +204,11 @@
     {
      "spec": "cL_brk_high25>0+atr_r>=1.2+cvd_z>=1|PYR",
      "market": "stock",
-     "n": 53,
-     "n_live": 53,
+     "n": 50,
+     "n_live": 50,
      "n_post_reg": 0,
-     "ev": 0.283,
-     "random_z": 0.46,
+     "ev": 0.3543,
+     "random_z": 0.3,
      "to_promo_n": 0,
      "eta": null,
      "beats_p95": false
@@ -216,29 +216,29 @@
     {
      "spec": "cL_brk_high25>0+atr_r>=1.2+cvd_z>=1|R",
      "market": "stock",
-     "n": 53,
-     "n_live": 53,
+     "n": 50,
+     "n_live": 50,
      "n_post_reg": 0,
-     "ev": 0.2709,
-     "random_z": 0.66,
+     "ev": 0.3081,
+     "random_z": 0.6,
      "to_promo_n": 0,
      "eta": null,
      "beats_p95": false
     }
    ],
    "eta_promo": null,
-   "opens_per_day": 693.1,
+   "opens_per_day": 689.6,
    "rate_days": 14,
-   "ts_utc": "2026-12-21T18:40"
+   "ts_utc": "2026-12-21T19:40"
   },
   "news": {
-   "n_24h": 1293,
+   "n_24h": 1294,
    "n_hi": 15,
    "by_category": {
-    "crypto": 533,
-    "stock": 305,
+    "crypto": 520,
+    "stock": 328,
     "macro": 96,
-    "commodity_fx": 359
+    "commodity_fx": 350
    },
    "sources_green": 39,
    "sources_red": 0,
@@ -248,7 +248,7 @@
     "src": "kucoin_delist",
     "ts": "2026-12-21T06:24:00Z"
    },
-   "run_at": "2026-12-21T19:18:02",
+   "run_at": "2026-12-21T20:18:02",
    "impact": {
     "line": "｜實證：23 類消息裡 1 類會動價格、4 類不會、18 類樣本不足(事件 n=430)；黑窗 差異落在噪音裡, 黑窗沒有證據",
     "n_topics": 23,
@@ -262,8 +262,8 @@
     "ts": "2026-12-19T20:30:24"
    },
    "trump": {
-    "line": "｜川普：近 24h 29 則發言、提到 GOLD×3／EWT×2／GEOPOL×2、淨多空 +0.9",
-    "n_24h": 29,
+    "line": "｜川普：近 24h 28 則發言、提到 GOLD×3／EWT×2／GEOPOL×2、淨多空 +0.9",
+    "n_24h": 28,
     "net_long_24h": 0.89,
     "top_symbols": [
      {
@@ -302,7 +302,7 @@
       "short": 0
      }
     ],
-    "run_at": "2026-12-21T19:09:02"
+    "run_at": "2026-12-21T20:09:02"
    }
   },
   "calendar": {
@@ -314,7 +314,7 @@
    "blackout_event": null,
    "blackout_markets": [],
    "head": null,
-   "age_h": 1.0,
+   "age_h": 2.0,
    "ts": "2026-12-21T18:20:01"
   },
   "live_shadow": {
@@ -398,12 +398,12 @@
     "funding_missing": 0
    },
    "n_open": 0,
-   "ts": "2026-12-21T19:10:12Z"
+   "ts": "2026-12-21T20:10:20Z"
   }
  },
  "north_star": {
   "ts": "2026-12-21T08:00:02",
-  "age_h": 19.3,
+  "age_h": 20.3,
   "stale": false,
   "risk_light": "green",
   "risk_why": "三項都在門檻內",
@@ -469,11 +469,11 @@
   "nest": "queen_weight 鏈內 nest",
   "actions": "actions.json",
   "decisions": "decisions.json",
-  "attendance": "supervision_state.json @ 2026-12-21T19:05",
+  "attendance": "supervision_state.json @ 2026-12-21T20:05",
   "events": "events.jsonl",
   "month_r": "tama-trading/tama_memory.json 實彈帳本(B1 + TL/SC/MRS/AUTO)",
   "calendar": "calendar_board.json @ 2026-12-21T18:20:01",
-  "news": "news_board.json @ 2026-12-21T19:18:02",
+  "news": "news_board.json @ 2026-12-21T20:18:02",
   "north_star": "goal_state.json @ 2026-12-21T08:00:02",
   "rules": "brief_rules.json v1.0"
  },
