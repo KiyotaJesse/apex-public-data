@@ -1,6 +1,6 @@
 {
- "ts": "2026-12-24T10:20:05",
- "data_ts": "2026-12-24T10:20:01",
+ "ts": "2026-12-24T11:20:06",
+ "data_ts": "2026-12-24T11:20:01",
  "data_age_h": 0.0,
  "stale": false,
  "verdict": {
@@ -148,11 +148,11 @@
    "q": "非加密 商品 市場組合 cS_trap_hi>=0.1+coil>=0.6|TP3R 過五關+隨機基準(EV+0.32 n=229 p_fa",
    "rec": "A"
   },
-  "line": "近 24 小時: 自動裁決 0 件、自動修復/回滾 0 件。下一個自動到期 D371(2026-12-26), 沒人異議就採建議 A。成形雷達: 成形中 1028 檔／已成形 205 檔(全條件 205)(跨 5 市場; 宇宙 692 檔, 休市排除 141)。預言帳：1660 則前瞻在等結算、持牌 15／預言者 614。消息：近 24h 1238 則／高重要 29 則／最新一則「Gate Will Delist FLEX Perpetual Futures 」(來源 1 個停抓中)｜實證：23 類消息裡 1 類會動價格、4 類不會、18 類樣本不足(事件 n=430)；黑窗 差異落在噪音裡, 黑窗沒有證據｜川普：近 24h 42 則發言、提到 WTI×7／BA×2／GEOPOL×2、淨多空 +1.1。今日事件：0 件(無)／黑窗中：否。影子: 追蹤中 6877 單／已結 4183 單(live 4173＋登記日回填 10)／226 個規格在追；最接近晉升的 cS_vwap_dev>=1+vol_r>=1.5+co(crypto) 已達 n=52 EV=+1.295R，但還沒贏隨機 p95。現役前瞻(役, 2026-09-01 起): B1 n=15 EV-0.461、TL n=20 EV-0.111、MRS n=108 EV+0.059、SC1 n=146 EV-0.262、SC3 n=569 EV-0.241；最差 B1(-0.461R)、最好 MRS(+0.059R)；合計 858 筆 EV-0.208R(樣本只有兩週、同一 regime, 不能當三年樣本外的反證)。下架影子(汰): 前瞻 n=3、淨EV+1.696R、可交易率 23%(3/13)。",
+  "line": "近 24 小時: 自動裁決 0 件、自動修復/回滾 0 件。下一個自動到期 D371(2026-12-26), 沒人異議就採建議 A。成形雷達: 成形中 1124 檔／已成形 192 檔(全條件 192)(跨 5 市場; 宇宙 691 檔, 休市排除 142)。預言帳：1653 則前瞻在等結算、持牌 19／預言者 614。消息：近 24h 1260 則／高重要 31 則／最新一則「Gate Will Delist FLEX Perpetual Futures 」(來源 1 個停抓中)｜實證：23 類消息裡 1 類會動價格、4 類不會、18 類樣本不足(事件 n=430)；黑窗 差異落在噪音裡, 黑窗沒有證據｜川普：近 24h 42 則發言、提到 WTI×7／BA×2／GEOPOL×2、淨多空 +1.1。今日事件：0 件(無)／黑窗中：否。影子: 追蹤中 6543 單／已結 4355 單(live 4345＋登記日回填 10)／230 個規格在追；最接近晉升的 cS_vwap_dev>=1+vol_r>=1.5+co(crypto) 已達 n=51 EV=+1.331R，且贏隨機 p95（已建晉升待決）。現役前瞻(役, 2026-09-01 起): B1 n=15 EV-0.461、TL n=20 EV-0.111、MRS n=108 EV+0.059、SC1 n=146 EV-0.262、SC3 n=569 EV-0.241；最差 B1(-0.461R)、最好 MRS(+0.059R)；合計 858 筆 EV-0.208R(樣本只有兩週、同一 regime, 不能當三年樣本外的反證)。下架影子(汰): 前瞻 n=3、淨EV+1.696R、可交易率 23%(3/13)。",
   "radar": {
-   "forming": 1028,
-   "fired": 205,
-   "fired_full": 205,
+   "forming": 1124,
+   "fired": 192,
+   "fired_full": 192,
    "markets": [
     "commodity",
     "crypto",
@@ -160,43 +160,55 @@
     "index",
     "stock"
    ],
-   "universe_fresh": 692,
-   "stale_excluded": 141,
-   "ts_utc": "2026-12-24T01:35",
+   "universe_fresh": 691,
+   "stale_excluded": 142,
+   "ts_utc": "2026-12-24T02:35",
    "age_h": 0.8
   },
   "forecast": {
-   "pending": 1660,
-   "licensed": 15,
+   "pending": 1653,
+   "licensed": 19,
    "forecasters": 614,
-   "n_forecasts": 131405,
-   "n_resolved": 129745,
-   "asOf": "2026-12-24T01:40:35"
+   "n_forecasts": 131459,
+   "n_resolved": 129806,
+   "asOf": "2026-12-24T02:40:36"
   },
   "shadow": {
-   "n_open": 6877,
-   "n_closed": 4183,
-   "n_live": 4173,
+   "n_open": 6543,
+   "n_closed": 4355,
+   "n_live": 4345,
    "n_post_reg": 10,
    "n_backfill": 0,
-   "n_specs": 226,
+   "n_specs": 230,
    "best": {
     "spec": "cS_vwap_dev>=1+vol_r>=1.5+coil>=0.6|PYR",
     "market": "crypto",
-    "n": 52,
-    "ev": 1.295,
+    "n": 51,
+    "ev": 1.3314,
     "to_promo_n": 0,
-    "beats_p95": false
+    "beats_p95": true
    },
    "nearest": [
     {
      "spec": "cS_vwap_dev>=1+vol_r>=1.5+coil>=0.6|PYR",
      "market": "crypto",
-     "n": 52,
-     "n_live": 52,
+     "n": 51,
+     "n_live": 51,
      "n_post_reg": 0,
-     "ev": 1.295,
-     "random_z": 2.03,
+     "ev": 1.3314,
+     "random_z": 2.09,
+     "to_promo_n": 0,
+     "eta": null,
+     "beats_p95": true
+    },
+    {
+     "spec": "cS_cvd_div>=0.3+vol_r>=1.5+cvd_z<=-1|TP3R",
+     "market": "crypto",
+     "n": 73,
+     "n_live": 73,
+     "n_post_reg": 0,
+     "ev": 0.8007,
+     "random_z": 1.27,
      "to_promo_n": 0,
      "eta": null,
      "beats_p95": false
@@ -212,33 +224,21 @@
      "to_promo_n": 0,
      "eta": null,
      "beats_p95": false
-    },
-    {
-     "spec": "cS_cvd_div>=0.3+vol_r>=1.5+cvd_z<=-1|TP3R",
-     "market": "crypto",
-     "n": 75,
-     "n_live": 75,
-     "n_post_reg": 0,
-     "ev": 0.751,
-     "random_z": 1.09,
-     "to_promo_n": 0,
-     "eta": null,
-     "beats_p95": false
     }
    ],
    "eta_promo": null,
-   "opens_per_day": 767.0,
+   "opens_per_day": 755.4,
    "rate_days": 14,
-   "ts_utc": "2026-12-24T01:40"
+   "ts_utc": "2026-12-24T02:40"
   },
   "news": {
-   "n_24h": 1238,
-   "n_hi": 29,
+   "n_24h": 1260,
+   "n_hi": 31,
    "by_category": {
-    "crypto": 398,
+    "crypto": 413,
     "stock": 408,
-    "macro": 104,
-    "commodity_fx": 328
+    "macro": 106,
+    "commodity_fx": 333
    },
    "sources_green": 38,
    "sources_red": 1,
@@ -248,7 +248,7 @@
     "src": "gate_delist",
     "ts": "2026-12-23T12:11:36Z"
    },
-   "run_at": "2026-12-24T02:18:01",
+   "run_at": "2026-12-24T03:18:01",
    "impact": {
     "line": "｜實證：23 類消息裡 1 類會動價格、4 類不會、18 類樣本不足(事件 n=430)；黑窗 差異落在噪音裡, 黑窗沒有證據",
     "n_topics": 23,
@@ -302,7 +302,7 @@
       "short": 0
      }
     ],
-    "run_at": "2026-12-24T02:09:01"
+    "run_at": "2026-12-24T03:09:01"
    }
   },
   "calendar": {
@@ -314,8 +314,8 @@
    "blackout_event": null,
    "blackout_markets": [],
    "head": null,
-   "age_h": 4.0,
-   "ts": "2026-12-23T22:20:01"
+   "age_h": 1.0,
+   "ts": "2026-12-24T02:20:01"
   },
   "live_shadow": {
    "window": {
@@ -398,12 +398,12 @@
     "funding_missing": 0
    },
    "n_open": 0,
-   "ts": "2026-12-24T02:10:10Z"
+   "ts": "2026-12-24T03:10:10Z"
   }
  },
  "north_star": {
   "ts": "2026-12-24T08:00:05",
-  "age_h": 2.3,
+  "age_h": 3.3,
   "stale": false,
   "risk_light": "green",
   "risk_why": "三項都在門檻內",
@@ -469,11 +469,11 @@
   "nest": "queen_weight 鏈內 nest",
   "actions": "actions.json",
   "decisions": "decisions.json",
-  "attendance": "supervision_state.json @ 2026-12-24T02:05",
+  "attendance": "supervision_state.json @ 2026-12-24T03:05",
   "events": "events.jsonl",
   "month_r": "tama-trading/tama_memory.json 實彈帳本(B1 + TL/SC/MRS/AUTO)",
-  "calendar": "calendar_board.json @ 2026-12-23T22:20:01",
-  "news": "news_board.json @ 2026-12-24T02:18:01",
+  "calendar": "calendar_board.json @ 2026-12-24T02:20:01",
+  "news": "news_board.json @ 2026-12-24T03:18:01",
   "north_star": "goal_state.json @ 2026-12-24T08:00:05",
   "rules": "brief_rules.json v1.0"
  },
