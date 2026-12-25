@@ -1,6 +1,6 @@
 {
- "ts": "2026-12-25T18:20:06",
- "data_ts": "2026-12-25T18:20:02",
+ "ts": "2026-12-25T19:20:06",
+ "data_ts": "2026-12-25T19:20:02",
  "data_age_h": 0.0,
  "stale": false,
  "verdict": {
@@ -149,44 +149,45 @@
    "q": "非加密 商品 市場組合 cS_trap_hi>=0.1+coil>=0.6|TP3R 過五關+隨機基準(EV+0.32 n=229 p_fa",
    "rec": "A"
   },
-  "line": "近 24 小時: 自動裁決 0 件、自動修復/回滾 0 件。下一個自動到期 D371(2026-12-26), 沒人異議就採建議 A。成形雷達: 成形中 313 檔／已成形 69 檔(全條件 69)(跨 4 市場; 宇宙 415 檔, 休市排除 539)。預言帳：1880 則前瞻在等結算、持牌 21／預言者 615。消息：近 24h 828 則／高重要 14 則／最新一則「Former CFTC Chair: Nothing you do with m」(來源 1 個停抓中)｜實證：23 類消息裡 1 類會動價格、4 類不會、18 類樣本不足(事件 n=430)；黑窗 差異落在噪音裡, 黑窗沒有證據｜川普：近 24h 11 則發言、提到 NVDA×2／TARIFF×2／QQQ×1、淨多空 +1.0。今日事件：1 件(最重要 Deribit BTC/ETH 月選 16:00)／黑窗中：否。影子: 追蹤中 4624 單／已結 4037 單(live 4037＋登記日回填 0)／221 個規格在追；最接近晉升的 cS_cvd_div>=0.3+vol_r>=1.5+c(stock) 已達 n=32 EV=+0.868R，且贏隨機 p95（已建晉升待決）。現役前瞻(役, 2026-09-01 起): B1 n=15 EV-0.461、TL n=20 EV-0.111、MRS n=108 EV+0.059、SC1 n=146 EV-0.262、SC3 n=569 EV-0.241；最差 B1(-0.461R)、最好 MRS(+0.059R)；合計 858 筆 EV-0.208R(樣本只有兩週、同一 regime, 不能當三年樣本外的反證)。下架影子(汰): 前瞻 n=3、淨EV+1.696R、可交易率 23%(3/13)。",
+  "line": "近 24 小時: 自動裁決 0 件、自動修復/回滾 0 件。下一個自動到期 D371(2026-12-26), 沒人異議就採建議 A。成形雷達: 成形中 347 檔／已成形 105 檔(全條件 105)(跨 5 市場; 宇宙 415 檔, 休市排除 539)。預言帳：1889 則前瞻在等結算、持牌 23／預言者 615。消息：近 24h 842 則／高重要 12 則／最新一則「Discontinuation of MOVR, INIT, SLX, CORE」(來源 1 個停抓中)｜實證：23 類消息裡 1 類會動價格、4 類不會、18 類樣本不足(事件 n=430)；黑窗 差異落在噪音裡, 黑窗沒有證據｜川普：近 24h 12 則發言、提到 NVDA×2／TARIFF×2／QQQ×1、淨多空 +1.0。今日事件：0 件(無)／黑窗中：否。影子: 追蹤中 4627 單／已結 4039 單(live 4039＋登記日回填 0)／220 個規格在追；最接近晉升的 cS_cvd_div>=0.3+vol_r>=1.5+c(stock) 已達 n=32 EV=+0.868R，但還沒贏隨機 p95。現役前瞻(役, 2026-09-01 起): B1 n=15 EV-0.461、TL n=20 EV-0.111、MRS n=108 EV+0.059、SC1 n=146 EV-0.262、SC3 n=569 EV-0.241；最差 B1(-0.461R)、最好 MRS(+0.059R)；合計 858 筆 EV-0.208R(樣本只有兩週、同一 regime, 不能當三年樣本外的反證)。下架影子(汰): 前瞻 n=3、淨EV+1.696R、可交易率 23%(3/13)。",
   "radar": {
-   "forming": 313,
-   "fired": 69,
-   "fired_full": 69,
+   "forming": 347,
+   "fired": 105,
+   "fired_full": 105,
    "markets": [
     "commodity",
     "crypto",
     "fx",
+    "index",
     "stock"
    ],
    "universe_fresh": 415,
    "stale_excluded": 539,
-   "ts_utc": "2026-12-25T09:35",
+   "ts_utc": "2026-12-25T10:35",
    "age_h": 0.8
   },
   "forecast": {
-   "pending": 1880,
-   "licensed": 21,
+   "pending": 1889,
+   "licensed": 23,
    "forecasters": 615,
-   "n_forecasts": 133313,
-   "n_resolved": 131433,
-   "asOf": "2026-12-25T09:40:39"
+   "n_forecasts": 133368,
+   "n_resolved": 131479,
+   "asOf": "2026-12-25T10:40:42"
   },
   "shadow": {
-   "n_open": 4624,
-   "n_closed": 4037,
-   "n_live": 4037,
+   "n_open": 4627,
+   "n_closed": 4039,
+   "n_live": 4039,
    "n_post_reg": 0,
    "n_backfill": 0,
-   "n_specs": 221,
+   "n_specs": 220,
    "best": {
     "spec": "cS_cvd_div>=0.3+vol_r>=1.5+cvd_z<=-1|TP3R",
     "market": "stock",
     "n": 32,
     "ev": 0.8683,
     "to_promo_n": 0,
-    "beats_p95": true
+    "beats_p95": false
    },
    "nearest": [
     {
@@ -196,10 +197,10 @@
      "n_live": 32,
      "n_post_reg": 0,
      "ev": 0.8683,
-     "random_z": 1.76,
+     "random_z": 1.74,
      "to_promo_n": 0,
      "eta": null,
-     "beats_p95": true
+     "beats_p95": false
     },
     {
      "spec": "cS_cvd_div>=0.3+vol_r>=1.5+cvd_z<=-1",
@@ -227,28 +228,28 @@
     }
    ],
    "eta_promo": null,
-   "opens_per_day": 596.8,
+   "opens_per_day": 597.1,
    "rate_days": 14,
-   "ts_utc": "2026-12-25T09:40"
+   "ts_utc": "2026-12-25T10:40"
   },
   "news": {
-   "n_24h": 828,
-   "n_hi": 14,
+   "n_24h": 842,
+   "n_hi": 12,
    "by_category": {
-    "stock": 221,
-    "crypto": 307,
-    "macro": 51,
-    "commodity_fx": 249
+    "crypto": 312,
+    "stock": 212,
+    "macro": 52,
+    "commodity_fx": 266
    },
    "sources_green": 38,
    "sources_red": 1,
    "top": {
-    "t": "Former CFTC Chair: Nothing you do with money is private anymore",
-    "imp": 80,
-    "src": "yahoo_finance",
-    "ts": "2026-12-24T11:00:00Z"
+    "t": "Discontinuation of MOVR, INIT, SLX, CORE as Collateral and Lending Asset",
+    "imp": 73,
+    "src": "bybit_delist",
+    "ts": "2026-12-25T10:00:03Z"
    },
-   "run_at": "2026-12-25T10:18:02",
+   "run_at": "2026-12-25T11:18:01",
    "impact": {
     "line": "｜實證：23 類消息裡 1 類會動價格、4 類不會、18 類樣本不足(事件 n=430)；黑窗 差異落在噪音裡, 黑窗沒有證據",
     "n_topics": 23,
@@ -262,8 +263,8 @@
     "ts": "2026-12-19T20:30:24"
    },
    "trump": {
-    "line": "｜川普：近 24h 11 則發言、提到 NVDA×2／TARIFF×2／QQQ×1、淨多空 +1.0",
-    "n_24h": 11,
+    "line": "｜川普：近 24h 12 則發言、提到 NVDA×2／TARIFF×2／QQQ×1、淨多空 +1.0",
+    "n_24h": 12,
     "net_long_24h": 1.0,
     "top_symbols": [
      {
@@ -302,33 +303,20 @@
       "short": 0
      }
     ],
-    "run_at": "2026-12-25T10:09:02"
+    "run_at": "2026-12-25T11:09:02"
    }
   },
   "calendar": {
-   "n_today": 1,
+   "n_today": 0,
    "n_tomorrow": 0,
-   "n_next7d": 2,
+   "n_next7d": 1,
    "n_week_high": 0,
    "in_blackout": false,
    "blackout_event": null,
    "blackout_markets": [],
-   "head": {
-    "ts_taipei": "2026-12-25 16:00",
-    "ts_utc": "2026-12-25T08:00:00Z",
-    "name": "Deribit BTC/ETH 月選擇權到期",
-    "importance": 2,
-    "category": "expiry",
-    "markets": [
-     "crypto"
-    ],
-    "symbols": [],
-    "confirmed": false,
-    "source": "rule:opex_btc",
-    "blackout": "1.0h/1.0h"
-   },
-   "age_h": 4.0,
-   "ts": "2026-12-25T06:20:02"
+   "head": null,
+   "age_h": 1.0,
+   "ts": "2026-12-25T10:20:02"
   },
   "live_shadow": {
    "window": {
@@ -411,12 +399,12 @@
     "funding_missing": 0
    },
    "n_open": 0,
-   "ts": "2026-12-25T10:10:11Z"
+   "ts": "2026-12-25T11:10:10Z"
   }
  },
  "north_star": {
   "ts": "2026-12-25T08:00:02",
-  "age_h": 10.3,
+  "age_h": 11.3,
   "stale": false,
   "risk_light": "green",
   "risk_why": "三項都在門檻內",
@@ -482,11 +470,11 @@
   "nest": "queen_weight 鏈內 nest",
   "actions": "actions.json",
   "decisions": "decisions.json",
-  "attendance": "supervision_state.json @ 2026-12-25T10:05",
+  "attendance": "supervision_state.json @ 2026-12-25T11:05",
   "events": "events.jsonl",
   "month_r": "tama-trading/tama_memory.json 實彈帳本(B1 + TL/SC/MRS/AUTO)",
-  "calendar": "calendar_board.json @ 2026-12-25T06:20:02",
-  "news": "news_board.json @ 2026-12-25T10:18:02",
+  "calendar": "calendar_board.json @ 2026-12-25T10:20:02",
+  "news": "news_board.json @ 2026-12-25T11:18:01",
   "north_star": "goal_state.json @ 2026-12-25T08:00:02",
   "rules": "brief_rules.json v1.0"
  },
