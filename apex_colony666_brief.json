@@ -1,6 +1,6 @@
 {
- "ts": "2026-12-26T14:20:05",
- "data_ts": "2026-12-26T14:20:01",
+ "ts": "2026-12-26T15:20:05",
+ "data_ts": "2026-12-26T15:20:01",
  "data_age_h": 0.0,
  "stale": false,
  "verdict": {
@@ -170,11 +170,11 @@
    "q": "來源 boe_news 連 4 週的事件後波動低於基準(最近 n=130, 高於基準比率 45%), 要不要降它的 tier?",
    "rec": "A"
   },
-  "line": "近 24 小時: 自動裁決 4 件、自動修復/回滾 0 件。下一個自動到期 D380(2026-12-27), 沒人異議就採建議 A。成形雷達: 成形中 834 檔／已成形 68 檔(全條件 68)(跨 4 市場; 宇宙 362 檔, 休市排除 594)。預言帳：2131 則前瞻在等結算、持牌 21／預言者 615。消息：近 24h 623 則／高重要 12 則／最新一則「Coinbase exploited for more than $80 mil」(來源 1 個停抓中)｜實證：23 類消息裡 1 類會動價格、4 類不會、18 類樣本不足(事件 n=430)；黑窗 差異落在噪音裡, 黑窗沒有證據｜川普：近 24h 12 則發言、提到 GEOPOL×1／FOMC×1、淨多空 +0.0。今日事件：0 件(無)／黑窗中：否。影子: 追蹤中 3642 單／已結 4020 單(live 4020＋登記日回填 0)／205 個規格在追；最接近晉升的 cS_cvd_div>=0.3+atr_r>=1.2+c(stock) 已達 n=159 EV=+0.492R，但還沒贏隨機 p95。現役前瞻(役, 2026-09-01 起): B1 n=15 EV-0.461、TL n=20 EV-0.111、MRS n=108 EV+0.059、SC1 n=146 EV-0.262、SC3 n=569 EV-0.241；最差 B1(-0.461R)、最好 MRS(+0.059R)；合計 858 筆 EV-0.208R(樣本只有兩週、同一 regime, 不能當三年樣本外的反證)。下架影子(汰): 前瞻 n=3、淨EV+1.696R、可交易率 23%(3/13)。",
+  "line": "近 24 小時: 自動裁決 4 件、自動修復/回滾 0 件。下一個自動到期 D380(2026-12-27), 沒人異議就採建議 A。成形雷達: 成形中 802 檔／已成形 57 檔(全條件 57)(跨 4 市場; 宇宙 362 檔, 休市排除 594)。預言帳：2143 則前瞻在等結算、持牌 20／預言者 615。消息：近 24h 644 則／高重要 10 則／最新一則「Coinbase exploited for more than $80 mil」(來源 1 個停抓中)｜實證：23 類消息裡 1 類會動價格、4 類不會、18 類樣本不足(事件 n=430)；黑窗 差異落在噪音裡, 黑窗沒有證據｜川普：近 24h 12 則發言、提到 GEOPOL×1／FOMC×1、淨多空 +0.0。今日事件：0 件(無)／黑窗中：否。影子: 追蹤中 3633 單／已結 4019 單(live 4019＋登記日回填 0)／195 個規格在追；最接近晉升的 cS_cvd_div>=0.3+atr_r>=1.2+c(stock) 已達 n=160 EV=+0.482R，但還沒贏隨機 p95。現役前瞻(役, 2026-09-01 起): B1 n=15 EV-0.461、TL n=20 EV-0.111、MRS n=108 EV+0.059、SC1 n=146 EV-0.262、SC3 n=569 EV-0.241；最差 B1(-0.461R)、最好 MRS(+0.059R)；合計 858 筆 EV-0.208R(樣本只有兩週、同一 regime, 不能當三年樣本外的反證)。下架影子(汰): 前瞻 n=3、淨EV+1.696R、可交易率 23%(3/13)。",
   "radar": {
-   "forming": 834,
-   "fired": 68,
-   "fired_full": 68,
+   "forming": 802,
+   "fired": 57,
+   "fired_full": 57,
    "markets": [
     "commodity",
     "crypto",
@@ -183,29 +183,29 @@
    ],
    "universe_fresh": 362,
    "stale_excluded": 594,
-   "ts_utc": "2026-12-26T05:35",
+   "ts_utc": "2026-12-26T06:35",
    "age_h": 0.8
   },
   "forecast": {
-   "pending": 2131,
-   "licensed": 21,
+   "pending": 2143,
+   "licensed": 20,
    "forecasters": 615,
-   "n_forecasts": 134372,
-   "n_resolved": 132241,
-   "asOf": "2026-12-26T05:40:35"
+   "n_forecasts": 134426,
+   "n_resolved": 132283,
+   "asOf": "2026-12-26T06:40:36"
   },
   "shadow": {
-   "n_open": 3642,
-   "n_closed": 4020,
-   "n_live": 4020,
+   "n_open": 3633,
+   "n_closed": 4019,
+   "n_live": 4019,
    "n_post_reg": 0,
    "n_backfill": 0,
-   "n_specs": 205,
+   "n_specs": 195,
    "best": {
     "spec": "cS_cvd_div>=0.3+atr_r>=1.2+cvd_z<=-1|TP4R",
     "market": "stock",
-    "n": 159,
-    "ev": 0.4917,
+    "n": 160,
+    "ev": 0.4822,
     "to_promo_n": 0,
     "beats_p95": null
    },
@@ -213,10 +213,10 @@
     {
      "spec": "cS_cvd_div>=0.3+atr_r>=1.2+cvd_z<=-1|TP4R",
      "market": "stock",
-     "n": 159,
-     "n_live": 159,
+     "n": 160,
+     "n_live": 160,
      "n_post_reg": 0,
-     "ev": 0.4917,
+     "ev": 0.4822,
      "random_z": null,
      "to_promo_n": 0,
      "eta": null,
@@ -225,11 +225,11 @@
     {
      "spec": "cS_cvd_div>=0.3+atr_r>=1.2+cvd_z<=-1|TP6R",
      "market": "stock",
-     "n": 159,
-     "n_live": 159,
+     "n": 160,
+     "n_live": 160,
      "n_post_reg": 0,
-     "ev": 0.4795,
-     "random_z": 1.05,
+     "ev": 0.4701,
+     "random_z": 0.8,
      "to_promo_n": 0,
      "eta": null,
      "beats_p95": false
@@ -241,25 +241,25 @@
      "n_live": 43,
      "n_post_reg": 0,
      "ev": 0.4574,
-     "random_z": 1.47,
+     "random_z": 1.48,
      "to_promo_n": 0,
      "eta": null,
      "beats_p95": false
     }
    ],
    "eta_promo": null,
-   "opens_per_day": 524.3,
+   "opens_per_day": 523.6,
    "rate_days": 14,
-   "ts_utc": "2026-12-26T05:40"
+   "ts_utc": "2026-12-26T06:40"
   },
   "news": {
-   "n_24h": 623,
-   "n_hi": 12,
+   "n_24h": 644,
+   "n_hi": 10,
    "by_category": {
-    "crypto": 311,
-    "stock": 96,
-    "macro": 36,
-    "commodity_fx": 180
+    "crypto": 315,
+    "stock": 94,
+    "macro": 42,
+    "commodity_fx": 193
    },
    "sources_green": 38,
    "sources_red": 1,
@@ -269,7 +269,7 @@
     "src": "coindesk",
     "ts": "2026-12-25T14:24:30Z"
    },
-   "run_at": "2026-12-26T06:18:01",
+   "run_at": "2026-12-26T07:18:01",
    "impact": {
     "line": "｜實證：23 類消息裡 1 類會動價格、4 類不會、18 類樣本不足(事件 n=430)；黑窗 差異落在噪音裡, 黑窗沒有證據",
     "n_topics": 23,
@@ -302,7 +302,7 @@
       "short": 0
      }
     ],
-    "run_at": "2026-12-26T06:09:01"
+    "run_at": "2026-12-26T07:09:01"
    }
   },
   "calendar": {
@@ -314,8 +314,8 @@
    "blackout_event": null,
    "blackout_markets": [],
    "head": null,
-   "age_h": 4.0,
-   "ts": "2026-12-26T02:20:01"
+   "age_h": 1.0,
+   "ts": "2026-12-26T06:20:01"
   },
   "live_shadow": {
    "window": {
@@ -398,12 +398,12 @@
     "funding_missing": 0
    },
    "n_open": 0,
-   "ts": "2026-12-26T06:10:10Z"
+   "ts": "2026-12-26T07:10:10Z"
   }
  },
  "north_star": {
   "ts": "2026-12-26T08:00:03",
-  "age_h": 6.3,
+  "age_h": 7.3,
   "stale": false,
   "risk_light": "green",
   "risk_why": "三項都在門檻內",
@@ -469,11 +469,11 @@
   "nest": "queen_weight 鏈內 nest",
   "actions": "actions.json",
   "decisions": "decisions.json",
-  "attendance": "supervision_state.json @ 2026-12-26T06:05",
+  "attendance": "supervision_state.json @ 2026-12-26T07:05",
   "events": "events.jsonl",
   "month_r": "tama-trading/tama_memory.json 實彈帳本(B1 + TL/SC/MRS/AUTO)",
-  "calendar": "calendar_board.json @ 2026-12-26T02:20:01",
-  "news": "news_board.json @ 2026-12-26T06:18:01",
+  "calendar": "calendar_board.json @ 2026-12-26T06:20:01",
+  "news": "news_board.json @ 2026-12-26T07:18:01",
   "north_star": "goal_state.json @ 2026-12-26T08:00:03",
   "rules": "brief_rules.json v1.0"
  },
