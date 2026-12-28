@@ -1,6 +1,6 @@
 {
- "ts": "2026-12-29T06:20:06",
- "data_ts": "2026-12-29T06:20:01",
+ "ts": "2026-12-29T07:20:05",
+ "data_ts": "2026-12-29T07:20:01",
  "data_age_h": 0.0,
  "stale": false,
  "verdict": {
@@ -148,11 +148,11 @@
    "q": "非加密 商品 市場組合 cS_trap_hi>=0.1+ema_rel<0+coil>=0.6|TP6R 過五關+隨機基準(EV+0.72 ",
    "rec": "A"
   },
-  "line": "近 24 小時: 自動裁決 0 件、自動修復/回滾 0 件。下一個自動到期 D379(2027-01-02), 沒人異議就採建議 A。成形雷達: 成形中 2238 檔／已成形 608 檔(全條件 608)(跨 5 市場; 宇宙 682 檔, 休市排除 156)。預言帳：1626 則前瞻在等結算、持牌 12／預言者 618。消息：近 24h 1241 則／高重要 23 則／最新一則「8-K - Newbury Street II Acquisition Corp」(來源 1 個停抓中)｜實證：23 類消息裡 1 類會動價格、11 類不會、11 類樣本不足(事件 n=779)；黑窗 差異落在噪音裡, 黑窗沒有證據｜川普：近 24h 40 則發言、提到 EWT×11／META×10／GEOPOL×4、淨多空 +0.0。今日事件：0 件(無)／黑窗中：否。影子: 追蹤中 4056 單／已結 4045 單(live 4045＋登記日回填 0)／196 個規格在追；最接近晉升的 cL_impact>=1+vol_r>=1.5|TP6R(stock) 已達 n=41 EV=+0.382R，但還沒贏隨機 p95。現役前瞻(役, 2026-09-01 起): B1 n=15 EV-0.461、TL n=20 EV-0.111、MRS n=108 EV+0.059、SC1 n=146 EV-0.262、SC3 n=569 EV-0.241；最差 B1(-0.461R)、最好 MRS(+0.059R)；合計 858 筆 EV-0.208R(樣本只有兩週、同一 regime, 不能當三年樣本外的反證)。下架影子(汰): 前瞻 n=3、淨EV+1.696R、可交易率 23%(3/13)。",
+  "line": "近 24 小時: 自動裁決 0 件、自動修復/回滾 0 件。下一個自動到期 D379(2027-01-02), 沒人異議就採建議 A。成形雷達: 成形中 1968 檔／已成形 506 檔(全條件 506)(跨 5 市場; 宇宙 682 檔, 休市排除 156)。預言帳：1660 則前瞻在等結算、持牌 12／預言者 618。消息：近 24h 1263 則／高重要 23 則／最新一則「8-K - Newbury Street II Acquisition Corp」(來源 1 個停抓中)｜實證：23 類消息裡 1 類會動價格、11 類不會、11 類樣本不足(事件 n=779)；黑窗 差異落在噪音裡, 黑窗沒有證據｜川普：近 24h 41 則發言、提到 META×11／EWT×11／GEOPOL×4、淨多空 +0.0。今日事件：0 件(無)／黑窗中：否。影子: 追蹤中 4126 單／已結 4045 單(live 4045＋登記日回填 0)／196 個規格在追；最接近晉升的 cL_impact>=1+vol_r>=1.5|TP6R(stock) 已達 n=41 EV=+0.382R，但還沒贏隨機 p95。現役前瞻(役, 2026-09-01 起): B1 n=15 EV-0.461、TL n=20 EV-0.111、MRS n=108 EV+0.059、SC1 n=146 EV-0.262、SC3 n=569 EV-0.241；最差 B1(-0.461R)、最好 MRS(+0.059R)；合計 858 筆 EV-0.208R(樣本只有兩週、同一 regime, 不能當三年樣本外的反證)。下架影子(汰): 前瞻 n=3、淨EV+1.696R、可交易率 23%(3/13)。",
   "radar": {
-   "forming": 2238,
-   "fired": 608,
-   "fired_full": 608,
+   "forming": 1968,
+   "fired": 506,
+   "fired_full": 506,
    "markets": [
     "commodity",
     "crypto",
@@ -162,19 +162,19 @@
    ],
    "universe_fresh": 682,
    "stale_excluded": 156,
-   "ts_utc": "2026-12-28T21:35",
+   "ts_utc": "2026-12-28T22:35",
    "age_h": 0.8
   },
   "forecast": {
-   "pending": 1626,
+   "pending": 1660,
    "licensed": 12,
    "forecasters": 618,
-   "n_forecasts": 137908,
-   "n_resolved": 136282,
-   "asOf": "2026-12-28T21:40:39"
+   "n_forecasts": 137958,
+   "n_resolved": 136298,
+   "asOf": "2026-12-28T22:40:48"
   },
   "shadow": {
-   "n_open": 4056,
+   "n_open": 4126,
    "n_closed": 4045,
    "n_live": 4045,
    "n_post_reg": 0,
@@ -204,11 +204,11 @@
     {
      "spec": "cS_vwap_dev>=1.5+ema_rel<0+impact>=1|TP6R",
      "market": "stock",
-     "n": 140,
-     "n_live": 140,
+     "n": 139,
+     "n_live": 139,
      "n_post_reg": 0,
-     "ev": 0.2769,
-     "random_z": 1.23,
+     "ev": 0.3362,
+     "random_z": 1.22,
      "to_promo_n": 0,
      "eta": null,
      "beats_p95": false
@@ -216,29 +216,29 @@
     {
      "spec": "cS_vwap_dev>=2+ema_rel<0+impact>=1|TP6R",
      "market": "stock",
-     "n": 108,
-     "n_live": 108,
+     "n": 107,
+     "n_live": 107,
      "n_post_reg": 0,
-     "ev": 0.0798,
-     "random_z": 0.28,
+     "ev": 0.1549,
+     "random_z": 0.44,
      "to_promo_n": 0,
      "eta": null,
      "beats_p95": false
     }
    ],
    "eta_promo": null,
-   "opens_per_day": 553.9,
+   "opens_per_day": 558.9,
    "rate_days": 14,
-   "ts_utc": "2026-12-28T21:40"
+   "ts_utc": "2026-12-28T22:40"
   },
   "news": {
-   "n_24h": 1241,
+   "n_24h": 1263,
    "n_hi": 23,
    "by_category": {
-    "stock": 345,
-    "crypto": 466,
-    "commodity_fx": 304,
-    "macro": 126
+    "stock": 354,
+    "crypto": 470,
+    "commodity_fx": 314,
+    "macro": 125
    },
    "sources_green": 38,
    "sources_red": 1,
@@ -248,7 +248,7 @@
     "src": "sec_edgar_8k",
     "ts": "2026-12-28T21:16:04Z"
    },
-   "run_at": "2026-12-28T22:18:02",
+   "run_at": "2026-12-28T23:18:02",
    "impact": {
     "line": "｜實證：23 類消息裡 1 類會動價格、11 類不會、11 類樣本不足(事件 n=779)；黑窗 差異落在噪音裡, 黑窗沒有證據",
     "n_topics": 23,
@@ -262,23 +262,23 @@
     "ts": "2026-12-26T20:30:21"
    },
    "trump": {
-    "line": "｜川普：近 24h 40 則發言、提到 EWT×11／META×10／GEOPOL×4、淨多空 +0.0",
-    "n_24h": 40,
+    "line": "｜川普：近 24h 41 則發言、提到 META×11／EWT×11／GEOPOL×4、淨多空 +0.0",
+    "n_24h": 41,
     "net_long_24h": 0.0,
     "top_symbols": [
+     {
+      "symbol": "META",
+      "n": 11,
+      "net": 0.0,
+      "long": 0,
+      "short": 0
+     },
      {
       "symbol": "EWT",
       "n": 11,
       "net": -0.38,
       "long": 0,
       "short": 1
-     },
-     {
-      "symbol": "META",
-      "n": 10,
-      "net": 0.0,
-      "long": 0,
-      "short": 0
      },
      {
       "symbol": "GEOPOL",
@@ -302,7 +302,7 @@
       "short": 0
      }
     ],
-    "run_at": "2026-12-28T22:09:02"
+    "run_at": "2026-12-28T23:09:02"
    }
   },
   "calendar": {
@@ -314,8 +314,8 @@
    "blackout_event": null,
    "blackout_markets": [],
    "head": null,
-   "age_h": 0.3,
-   "ts": "2026-12-28T22:00:01"
+   "age_h": 1.0,
+   "ts": "2026-12-28T22:20:01"
   },
   "live_shadow": {
    "window": {
@@ -398,12 +398,12 @@
     "funding_missing": 0
    },
    "n_open": 0,
-   "ts": "2026-12-28T22:10:11Z"
+   "ts": "2026-12-28T23:10:11Z"
   }
  },
  "north_star": {
   "ts": "2026-12-28T08:00:02",
-  "age_h": 22.3,
+  "age_h": 23.3,
   "stale": false,
   "risk_light": "green",
   "risk_why": "三項都在門檻內",
@@ -469,11 +469,11 @@
   "nest": "queen_weight 鏈內 nest",
   "actions": "actions.json",
   "decisions": "decisions.json",
-  "attendance": "supervision_state.json @ 2026-12-28T22:05",
+  "attendance": "supervision_state.json @ 2026-12-28T23:05",
   "events": "events.jsonl",
   "month_r": "tama-trading/tama_memory.json 實彈帳本(B1 + TL/SC/MRS/AUTO)",
-  "calendar": "calendar_board.json @ 2026-12-28T22:00:01",
-  "news": "news_board.json @ 2026-12-28T22:18:02",
+  "calendar": "calendar_board.json @ 2026-12-28T22:20:01",
+  "news": "news_board.json @ 2026-12-28T23:18:02",
   "north_star": "goal_state.json @ 2026-12-28T08:00:02",
   "rules": "brief_rules.json v1.0"
  },
