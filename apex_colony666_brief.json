@@ -1,6 +1,6 @@
 {
- "ts": "2027-01-02T14:20:06",
- "data_ts": "2027-01-02T14:20:01",
+ "ts": "2027-01-02T15:20:05",
+ "data_ts": "2027-01-02T15:20:01",
  "data_age_h": 0.0,
  "stale": false,
  "verdict": {
@@ -148,96 +148,97 @@
    "q": "來源 gnews_fed 連 4 週的事件後波動低於基準(最近 n=44, 高於基準比率 27%), 要不要降它的 tier?",
    "rec": "A"
   },
-  "line": "近 24 小時: 自動裁決 1 件、自動修復/回滾 0 件。下一個自動到期 D389(2027-01-03), 沒人異議就採建議 A。成形雷達: 成形中 1108 檔／已成形 182 檔(全條件 182)(跨 4 市場; 宇宙 345 檔, 休市排除 613)。預言帳：2151 則前瞻在等結算、持牌 19／預言者 623。消息：近 24h 729 則／高重要 12 則／最新一則「UBS Maintains $5,000 Gold Price Target f」(來源 1 個停抓中)｜實證：23 類消息裡 1 類會動價格、11 類不會、11 類樣本不足(事件 n=779)；黑窗 差異落在噪音裡, 黑窗沒有證據｜川普：近 24h 19 則發言、提到 META×6／GOLD×6／GEOPOL×2、淨多空 +0.0。今日事件：0 件(無)／黑窗中：否。影子: 追蹤中 5932 單／已結 4028 單(live 4028＋登記日回填 0)／210 個規格在追；最接近晉升的 cS_rsi>=75+ema_rel<0|TP6R(stock) 已達 n=118 EV=+1.406R，但還沒贏隨機 p95。現役前瞻(役, 2026-09-01 起): B1 n=15 EV-0.461、TL n=20 EV-0.111、MRS n=108 EV+0.059、SC1 n=146 EV-0.262、SC3 n=569 EV-0.241；最差 B1(-0.461R)、最好 MRS(+0.059R)；合計 858 筆 EV-0.208R(樣本只有兩週、同一 regime, 不能當三年樣本外的反證)。下架影子(汰): 前瞻 n=3、淨EV+1.696R、可交易率 23%(3/13)。",
+  "line": "近 24 小時: 自動裁決 1 件、自動修復/回滾 0 件。下一個自動到期 D389(2027-01-03), 沒人異議就採建議 A。成形雷達: 成形中 1595 檔／已成形 323 檔(全條件 323)(跨 5 市場; 宇宙 345 檔, 休市排除 613)。預言帳：2169 則前瞻在等結算、持牌 17／預言者 624。消息：近 24h 761 則／高重要 12 則／最新一則「UBS Maintains $5,000 Gold Price Target f」(來源 1 個停抓中)｜實證：23 類消息裡 1 類會動價格、11 類不會、11 類樣本不足(事件 n=779)；黑窗 差異落在噪音裡, 黑窗沒有證據｜川普：近 24h 20 則發言、提到 META×7／GOLD×6／GEOPOL×2、淨多空 +0.0。今日事件：0 件(無)／黑窗中：否。影子: 追蹤中 5833 單／已結 4103 單(live 4103＋登記日回填 0)／210 個規格在追；最接近晉升的 cS_rsi>=75+ema_rel<0|TP6R(stock) 已達 n=124 EV=+1.423R，且贏隨機 p95（已建晉升待決）。現役前瞻(役, 2026-09-01 起): B1 n=15 EV-0.461、TL n=20 EV-0.111、MRS n=108 EV+0.059、SC1 n=146 EV-0.262、SC3 n=569 EV-0.241；最差 B1(-0.461R)、最好 MRS(+0.059R)；合計 858 筆 EV-0.208R(樣本只有兩週、同一 regime, 不能當三年樣本外的反證)。下架影子(汰): 前瞻 n=3、淨EV+1.696R、可交易率 23%(3/13)。",
   "radar": {
-   "forming": 1108,
-   "fired": 182,
-   "fired_full": 182,
+   "forming": 1595,
+   "fired": 323,
+   "fired_full": 323,
    "markets": [
     "commodity",
     "crypto",
+    "fx",
     "index",
     "stock"
    ],
    "universe_fresh": 345,
    "stale_excluded": 613,
-   "ts_utc": "2027-01-02T05:35",
+   "ts_utc": "2027-01-02T06:35",
    "age_h": 0.8
   },
   "forecast": {
-   "pending": 2151,
-   "licensed": 19,
-   "forecasters": 623,
-   "n_forecasts": 143713,
-   "n_resolved": 141562,
-   "asOf": "2027-01-02T05:41:13"
+   "pending": 2169,
+   "licensed": 17,
+   "forecasters": 624,
+   "n_forecasts": 143763,
+   "n_resolved": 141594,
+   "asOf": "2027-01-02T06:40:48"
   },
   "shadow": {
-   "n_open": 5932,
-   "n_closed": 4028,
-   "n_live": 4028,
+   "n_open": 5833,
+   "n_closed": 4103,
+   "n_live": 4103,
    "n_post_reg": 0,
    "n_backfill": 0,
    "n_specs": 210,
    "best": {
     "spec": "cS_rsi>=75+ema_rel<0|TP6R",
     "market": "stock",
-    "n": 118,
-    "ev": 1.4063,
+    "n": 124,
+    "ev": 1.4227,
     "to_promo_n": 0,
-    "beats_p95": false
+    "beats_p95": true
    },
    "nearest": [
     {
      "spec": "cS_rsi>=75+ema_rel<0|TP6R",
      "market": "stock",
-     "n": 118,
-     "n_live": 118,
+     "n": 124,
+     "n_live": 124,
      "n_post_reg": 0,
-     "ev": 1.4063,
-     "random_z": 1.72,
-     "to_promo_n": 0,
-     "eta": null,
-     "beats_p95": false
-    },
-    {
-     "spec": "cS_vwap_dev>=2+ema_rel<0+impact>=1|TP6R",
-     "market": "stock",
-     "n": 81,
-     "n_live": 81,
-     "n_post_reg": 0,
-     "ev": 1.1815,
-     "random_z": 2.36,
+     "ev": 1.4227,
+     "random_z": 1.86,
      "to_promo_n": 0,
      "eta": null,
      "beats_p95": true
     },
     {
-     "spec": "cS_rsi>=70+ema_rel<0|TP6R",
+     "spec": "cS_vwap_dev>=2+ema_rel<0+impact>=1|TP6R",
      "market": "stock",
-     "n": 141,
-     "n_live": 141,
+     "n": 86,
+     "n_live": 86,
      "n_post_reg": 0,
-     "ev": 1.0197,
-     "random_z": 1.76,
+     "ev": 1.2137,
+     "random_z": 2.44,
      "to_promo_n": 0,
      "eta": null,
-     "beats_p95": false
+     "beats_p95": true
+    },
+    {
+     "spec": "cS_rsi>=65+ema_rel<0+impact>=1|TP6R",
+     "market": "stock",
+     "n": 104,
+     "n_live": 104,
+     "n_post_reg": 0,
+     "ev": 1.1128,
+     "random_z": 2.61,
+     "to_promo_n": 0,
+     "eta": null,
+     "beats_p95": true
     }
    ],
    "eta_promo": null,
-   "opens_per_day": 674.6,
+   "opens_per_day": 672.9,
    "rate_days": 14,
-   "ts_utc": "2027-01-02T05:40"
+   "ts_utc": "2027-01-02T06:40"
   },
   "news": {
-   "n_24h": 729,
+   "n_24h": 761,
    "n_hi": 12,
    "by_category": {
-    "stock": 140,
-    "crypto": 311,
-    "macro": 52,
-    "commodity_fx": 226
+    "stock": 141,
+    "crypto": 316,
+    "macro": 59,
+    "commodity_fx": 245
    },
    "sources_green": 38,
    "sources_red": 1,
@@ -247,7 +248,7 @@
     "src": "yahoo_finance",
     "ts": "2027-01-01T11:02:32Z"
    },
-   "run_at": "2027-01-02T06:18:01",
+   "run_at": "2027-01-02T07:18:01",
    "impact": {
     "line": "｜實證：23 類消息裡 1 類會動價格、11 類不會、11 類樣本不足(事件 n=779)；黑窗 差異落在噪音裡, 黑窗沒有證據",
     "n_topics": 23,
@@ -261,13 +262,13 @@
     "ts": "2026-12-26T20:30:21"
    },
    "trump": {
-    "line": "｜川普：近 24h 19 則發言、提到 META×6／GOLD×6／GEOPOL×2、淨多空 +0.0",
-    "n_24h": 19,
+    "line": "｜川普：近 24h 20 則發言、提到 META×7／GOLD×6／GEOPOL×2、淨多空 +0.0",
+    "n_24h": 20,
     "net_long_24h": 0.0,
     "top_symbols": [
      {
       "symbol": "META",
-      "n": 6,
+      "n": 7,
       "net": 0.0,
       "long": 0,
       "short": 0
@@ -301,7 +302,7 @@
       "short": 0
      }
     ],
-    "run_at": "2027-01-02T06:09:01"
+    "run_at": "2027-01-02T07:09:01"
    }
   },
   "calendar": {
@@ -313,8 +314,8 @@
    "blackout_event": null,
    "blackout_markets": [],
    "head": null,
-   "age_h": 4.0,
-   "ts": "2027-01-02T02:20:01"
+   "age_h": 1.0,
+   "ts": "2027-01-02T06:20:01"
   },
   "live_shadow": {
    "window": {
@@ -397,12 +398,12 @@
     "funding_missing": 0
    },
    "n_open": 0,
-   "ts": "2027-01-02T06:10:05Z"
+   "ts": "2027-01-02T07:10:04Z"
   }
  },
  "north_star": {
   "ts": "2027-01-02T08:00:01",
-  "age_h": 6.3,
+  "age_h": 7.3,
   "stale": false,
   "risk_light": "green",
   "risk_why": "三項都在門檻內",
@@ -468,11 +469,11 @@
   "nest": "queen_weight 鏈內 nest",
   "actions": "actions.json",
   "decisions": "decisions.json",
-  "attendance": "supervision_state.json @ 2027-01-02T06:05",
+  "attendance": "supervision_state.json @ 2027-01-02T07:05",
   "events": "events.jsonl",
   "month_r": "tama-trading/tama_memory.json 實彈帳本(B1 + TL/SC/MRS/AUTO)",
-  "calendar": "calendar_board.json @ 2027-01-02T02:20:01",
-  "news": "news_board.json @ 2027-01-02T06:18:01",
+  "calendar": "calendar_board.json @ 2027-01-02T06:20:01",
+  "news": "news_board.json @ 2027-01-02T07:18:01",
   "north_star": "goal_state.json @ 2027-01-02T08:00:01",
   "rules": "brief_rules.json v1.0"
  },
